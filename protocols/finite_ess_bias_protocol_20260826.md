@@ -2,7 +2,7 @@
 
 Operation ID: `softmcc-drift-finite-ess-bias-20260826`
 Date/time: 2026-08-27T00:20:00+03:00
-Tool: Claude Code; Model: claude-opus-5
+Tool: not published; Model: not published
 Status: **LOCKED BEFORE EXECUTION.** Hypotheses, estimands, seeds, decision
 rules, and kill conditions below are fixed prior to seeing any result on the
 confirmatory seeds.
@@ -10,7 +10,7 @@ confirmatory seeds.
 ## Motivation and its exploratory origin (declared, not hidden)
 
 An exploratory look at the existing 30 stationary units (seeds 1000–1029) of
-`experiments/2026-08-26_codex_local_kais_memory_matched` showed a signed
+`experiments/2026-08-26_local_kais_memory_matched` showed a signed
 deviation of −0.00544 at `w = 20` whose bootstrap interval excluded zero, with
 the same magnitude for the window and fading kernels. That analysis was not
 pre-registered and is treated here as hypothesis-generating only. It is not
@@ -118,6 +118,6 @@ clock.
 ## What this protocol does not authorize
 
 No manuscript edit, no gate transition, no claim of novelty, and no change to
-the frozen `2026-08-26_codex_local_kais_memory_matched` evidence. A positive
+the frozen `2026-08-26_local_kais_memory_matched` evidence. A positive
 result would license a separate, author-approved decision about whether and how
 to use it.

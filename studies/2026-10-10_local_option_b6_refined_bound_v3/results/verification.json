@@ -1,0 +1,32 @@
+{
+  "run_id": "2026-10-10_local_option_b6_refined_bound_v3",
+  "timestamp": "2026-10-10T15:15:11.756273+00:00",
+  "execution": {
+    "status": "completed",
+    "started_at": "2026-10-10T15:12:35.578316+00:00",
+    "ended_at": "2026-10-10T15:13:21.617763+00:00",
+    "stages": [
+      {
+        "stage": "stage_a",
+        "exit_code": 0,
+        "elapsed_seconds": 42.02200640000228,
+        "log_lines": 43
+      },
+      {
+        "stage": "stage_b",
+        "exit_code": 0,
+        "elapsed_seconds": 4.017384899998433,
+        "log_lines": 64
+      }
+    ],
+    "hessian_bounds_sha256": "9e925db3a9bb035972d54c30fd8d665f9ef712a582a5fd55337627cbb55e18e9",
+    "bound_table_sha256": "659b53de725ca75b822ac3ab51c2dff4d6a37d68fc17837814fe3c8ecc026771",
+    "analysis_sha256": "14d9bb4dd7b2f384089d40e1da7c9d37c5f143885564cdf72730e49559f63f33",
+    "measured_seconds_stage_a": 42.02200640000228,
+    "measured_seconds_stage_b": 4.017384899998433
+  },
+  "frozen_inputs_unchanged": true,
+  "historical_inputs_unchanged": true,
+  "extra_checks": {},
+  "pass_all": true
+}

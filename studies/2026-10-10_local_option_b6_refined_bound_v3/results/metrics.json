@@ -1,0 +1,14 @@
+{
+  "primary": "main_text",
+  "produced_metrics": [
+    "bound_refined",
+    "bound_original",
+    "coverage_refined",
+    "max_error",
+    "hessian_sup"
+  ],
+  "produced_baselines": [
+    "original_theorem_bound",
+    "empirical_bernstein_window_term"
+  ]
+}

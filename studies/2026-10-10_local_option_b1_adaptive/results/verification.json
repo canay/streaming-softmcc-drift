@@ -1,0 +1,17 @@
+{
+  "run_id": "2026-10-10_local_option_b1_adaptive",
+  "timestamp": "2026-10-10T13:54:17.253827+00:00",
+  "completed_units": 128,
+  "expected_units": 128,
+  "all_checkpoints_hash_verified": true,
+  "frozen_inputs_unchanged": true,
+  "design_checks": {
+    "synthetic_units": 120,
+    "ordered_units": 8,
+    "identity_checks_pass": true,
+    "b2_units_csv_sha256": "4204d52357504e58bd7f9b355fe6701e3b95f994199a823290f97441f67e4345",
+    "pass": true
+  },
+  "analysis_exit_code": 0,
+  "pass_all": true
+}

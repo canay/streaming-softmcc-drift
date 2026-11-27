@@ -75,7 +75,7 @@ code 0.
 ## Current Known Gaps
 
 - The curated repository is public at
-  `https://github.com/canay/streaming-softmcc-drift`; a citable release tag and
-  DOI archive are intentionally deferred during double-anonymous review.
+  `https://github.com/canay/streaming-softmcc-drift` as one version on its default
+  branch; no release tag is created, and a DOI archive remains deferred.
 - Raw CSV files and prepared real-data caches are deliberately excluded from the
   package; users must obtain source datasets and build local caches.

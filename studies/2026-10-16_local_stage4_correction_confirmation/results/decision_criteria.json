@@ -1,0 +1,49 @@
+{
+ "run_id": "2026-10-16_local_stage4_correction_confirmation",
+ "change_id": "MCC-DRIFT-20261016-STAGE4-CONFIRMATION",
+ "criteria": [
+  {
+   "criterion_id": "C-20",
+   "statistic": "E3 = |mean dev_corr| - |mean dev_raw|",
+   "window": 20,
+   "point": -0.006482951325909708,
+   "ci95": [
+    -0.007245707483198762,
+    -0.0045066789611261085
+   ],
+   "rule": "confirmed if upper < 0; reverse if lower > 0; otherwise not_confirmed",
+   "threshold": 0.0,
+   "direction": {
+    "expected": "negative",
+    "observed": "negative"
+   },
+   "result": "confirmed",
+   "discriminator": true,
+   "contributes_to": "H5 overall label"
+  },
+  {
+   "criterion_id": "C-40",
+   "statistic": "E3 = |mean dev_corr| - |mean dev_raw|",
+   "window": 40,
+   "point": -0.0027003762419623044,
+   "ci95": [
+    -0.0033067021853498456,
+    -0.0012874031171436285
+   ],
+   "rule": "confirmed if upper < 0; reverse if lower > 0; otherwise not_confirmed",
+   "threshold": 0.0,
+   "direction": {
+    "expected": "negative",
+    "observed": "negative"
+   },
+   "result": "confirmed",
+   "discriminator": true,
+   "contributes_to": "H5 overall label"
+  }
+ ],
+ "h5_label": "confirmed",
+ "k5": {
+  "applies_to_windows_not_confirmed": [],
+  "correction_not_shown_practically_useful": false
+ }
+}

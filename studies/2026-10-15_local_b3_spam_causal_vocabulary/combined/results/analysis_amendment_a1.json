@@ -1,0 +1,76 @@
+{
+  "amendment": "A1",
+  "operation_id": "SOFTMCC-ROUND-B-APPLY-A-20261015",
+  "written_at": "2026-10-15T18:45:36+03:00",
+  "rule": "frozen amendment A1 of the 2026-10-10 run applied unchanged: stored pair (fad100, adwin0.002), reference_better = fading better, 75 percent rule",
+  "source_sha256": {
+    "analysis.json": "d835e08708b9ecfaf3a853399906ea409c3408d8a2fdf6bf955d0257cfc1934a",
+    "paired_common_valid.csv": "c6623404a6cc068c563e05049e0b1eb2c5a1827d7948ef0be6cf15d37da132d1"
+  },
+  "primary_adaptive_question": {
+    "candidate": "fad100",
+    "reference": "adwin0.002",
+    "eligible_strata": 33,
+    "fading_better": 10,
+    "adwin_better": 23,
+    "agreement_fraction": 0.696969696969697,
+    "label": "heterogeneous",
+    "by_learner": {
+      "gaussian_nb": {
+        "fading_better": 2,
+        "n": 8
+      },
+      "mlp_online": {
+        "fading_better": 1,
+        "n": 9
+      },
+      "sgd_logistic": {
+        "fading_better": 4,
+        "n": 8
+      },
+      "sgd_modified_huber": {
+        "fading_better": 3,
+        "n": 8
+      }
+    },
+    "by_dataset": {
+      "airlines": {
+        "fading_better": 1,
+        "n": 4
+      },
+      "covertype": {
+        "fading_better": 0,
+        "n": 3
+      },
+      "electricity": {
+        "fading_better": 0,
+        "n": 2
+      },
+      "insects_abrupt_balanced": {
+        "fading_better": 0,
+        "n": 4
+      },
+      "insects_gradual_balanced": {
+        "fading_better": 4,
+        "n": 4
+      },
+      "ozone_level": {
+        "fading_better": 3,
+        "n": 4
+      },
+      "poker": {
+        "fading_better": 2,
+        "n": 4
+      },
+      "spam": {
+        "fading_better": 0,
+        "n": 4
+      },
+      "weather": {
+        "fading_better": 0,
+        "n": 4
+      }
+    }
+  },
+  "adaptive_label": "heterogeneous"
+}

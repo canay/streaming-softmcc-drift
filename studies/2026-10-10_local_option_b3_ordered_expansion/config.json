@@ -1,0 +1,359 @@
+{
+  "arm": "b3",
+  "operation_id": "OPTION-B-FINISH-20261010",
+  "run_id": "2026-10-10_local_option_b3_ordered_expansion",
+  "protocol": "PROTOCOL_FROZEN.md",
+  "protocol_sha256": "06def35faf3a7e28b07bb4aae981dfd732ef1a3e9f9a65a4eaa6e8d30c5a9290",
+  "change_id": "MCC-DRIFT-20261010-B3-ORDERED-EXPANSION",
+  "jobs": [
+    {
+      "id": "ozone_level_gaussian_nb",
+      "stage": "b3",
+      "dataset": "ozone_level",
+      "learner": "gaussian_nb",
+      "n_declared": 2536,
+      "historical_npz": "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/ozone_level_gaussian_nb.npz",
+      "historical_sha256": "2db9a4999da9a5ecc667a889c01ea43b4508f0767762be65752e27746419d2de"
+    },
+    {
+      "id": "ozone_level_sgd_logistic",
+      "stage": "b3",
+      "dataset": "ozone_level",
+      "learner": "sgd_logistic",
+      "n_declared": 2536,
+      "historical_npz": "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/ozone_level_sgd_logistic.npz",
+      "historical_sha256": "11e25b914b3e67aafa9f9c74ad06ad14fc3e4789250ef2831b8b010d471bf475"
+    },
+    {
+      "id": "ozone_level_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "ozone_level",
+      "learner": "sgd_modified_huber",
+      "n_declared": 2536
+    },
+    {
+      "id": "ozone_level_mlp_online",
+      "stage": "b3",
+      "dataset": "ozone_level",
+      "learner": "mlp_online",
+      "n_declared": 2536
+    },
+    {
+      "id": "spam_gaussian_nb",
+      "stage": "b3",
+      "dataset": "spam",
+      "learner": "gaussian_nb",
+      "n_declared": 9324
+    },
+    {
+      "id": "spam_sgd_logistic",
+      "stage": "b3",
+      "dataset": "spam",
+      "learner": "sgd_logistic",
+      "n_declared": 9324
+    },
+    {
+      "id": "spam_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "spam",
+      "learner": "sgd_modified_huber",
+      "n_declared": 9324
+    },
+    {
+      "id": "spam_mlp_online",
+      "stage": "b3",
+      "dataset": "spam",
+      "learner": "mlp_online",
+      "n_declared": 9324
+    },
+    {
+      "id": "weather_gaussian_nb",
+      "stage": "b3",
+      "dataset": "weather",
+      "learner": "gaussian_nb",
+      "n_declared": 18159
+    },
+    {
+      "id": "weather_sgd_logistic",
+      "stage": "b3",
+      "dataset": "weather",
+      "learner": "sgd_logistic",
+      "n_declared": 18159
+    },
+    {
+      "id": "weather_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "weather",
+      "learner": "sgd_modified_huber",
+      "n_declared": 18159
+    },
+    {
+      "id": "weather_mlp_online",
+      "stage": "b3",
+      "dataset": "weather",
+      "learner": "mlp_online",
+      "n_declared": 18159
+    },
+    {
+      "id": "insects_gradual_balanced_gaussian_nb",
+      "stage": "b3",
+      "dataset": "insects_gradual_balanced",
+      "learner": "gaussian_nb",
+      "n_declared": 24150,
+      "historical_npz": "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/insects_gradual_balanced_gaussian_nb.npz",
+      "historical_sha256": "5bf74900546ef5dc61be01a941f5a58273c8de221980ce764b34e5e7fb61cb86"
+    },
+    {
+      "id": "insects_gradual_balanced_sgd_logistic",
+      "stage": "b3",
+      "dataset": "insects_gradual_balanced",
+      "learner": "sgd_logistic",
+      "n_declared": 24150,
+      "historical_npz": "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/insects_gradual_balanced_sgd_logistic.npz",
+      "historical_sha256": "99225f422b8795ce2d33385081415ab577e41f00cf7b770c7e9595f15da2d128"
+    },
+    {
+      "id": "insects_gradual_balanced_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "insects_gradual_balanced",
+      "learner": "sgd_modified_huber",
+      "n_declared": 24150
+    },
+    {
+      "id": "insects_gradual_balanced_mlp_online",
+      "stage": "b3",
+      "dataset": "insects_gradual_balanced",
+      "learner": "mlp_online",
+      "n_declared": 24150
+    },
+    {
+      "id": "electricity_gaussian_nb",
+      "stage": "b3",
+      "dataset": "electricity",
+      "learner": "gaussian_nb",
+      "n_declared": 45312,
+      "historical_npz": "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/electricity_gaussian_nb.npz",
+      "historical_sha256": "d93abfdcba1aa3c5417dc6938964f56d4e3fa30d90c52fc9ac6ac9492bd90e00"
+    },
+    {
+      "id": "electricity_sgd_logistic",
+      "stage": "b3",
+      "dataset": "electricity",
+      "learner": "sgd_logistic",
+      "n_declared": 45312,
+      "historical_npz": "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/electricity_sgd_logistic.npz",
+      "historical_sha256": "eff0bdfc5725c3b9dbdfd3cc99e672faa93aa03307fdbfc0f1e5f01c2f66a7ca"
+    },
+    {
+      "id": "electricity_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "electricity",
+      "learner": "sgd_modified_huber",
+      "n_declared": 45312
+    },
+    {
+      "id": "electricity_mlp_online",
+      "stage": "b3",
+      "dataset": "electricity",
+      "learner": "mlp_online",
+      "n_declared": 45312
+    },
+    {
+      "id": "insects_abrupt_balanced_gaussian_nb",
+      "stage": "b3",
+      "dataset": "insects_abrupt_balanced",
+      "learner": "gaussian_nb",
+      "n_declared": 52848,
+      "historical_npz": "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/insects_abrupt_balanced_gaussian_nb.npz",
+      "historical_sha256": "c779c50254c81877dca229e371d099080959218c8fabfcb2568f010d2c6f82f0"
+    },
+    {
+      "id": "insects_abrupt_balanced_sgd_logistic",
+      "stage": "b3",
+      "dataset": "insects_abrupt_balanced",
+      "learner": "sgd_logistic",
+      "n_declared": 52848,
+      "historical_npz": "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/insects_abrupt_balanced_sgd_logistic.npz",
+      "historical_sha256": "32f288b748548d6fe8814f82516c662b7b71788d837e8be15feffee5a9731eed"
+    },
+    {
+      "id": "insects_abrupt_balanced_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "insects_abrupt_balanced",
+      "learner": "sgd_modified_huber",
+      "n_declared": 52848
+    },
+    {
+      "id": "insects_abrupt_balanced_mlp_online",
+      "stage": "b3",
+      "dataset": "insects_abrupt_balanced",
+      "learner": "mlp_online",
+      "n_declared": 52848
+    },
+    {
+      "id": "airlines_gaussian_nb",
+      "stage": "b3",
+      "dataset": "airlines",
+      "learner": "gaussian_nb",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "airlines_sgd_logistic",
+      "stage": "b3",
+      "dataset": "airlines",
+      "learner": "sgd_logistic",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "airlines_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "airlines",
+      "learner": "sgd_modified_huber",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "airlines_mlp_online",
+      "stage": "b3",
+      "dataset": "airlines",
+      "learner": "mlp_online",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "poker_gaussian_nb",
+      "stage": "b3",
+      "dataset": "poker",
+      "learner": "gaussian_nb",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "poker_sgd_logistic",
+      "stage": "b3",
+      "dataset": "poker",
+      "learner": "sgd_logistic",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "poker_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "poker",
+      "learner": "sgd_modified_huber",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "poker_mlp_online",
+      "stage": "b3",
+      "dataset": "poker",
+      "learner": "mlp_online",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "covertype_gaussian_nb",
+      "stage": "b3",
+      "dataset": "covertype",
+      "learner": "gaussian_nb",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "covertype_sgd_logistic",
+      "stage": "b3",
+      "dataset": "covertype",
+      "learner": "sgd_logistic",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "covertype_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "covertype",
+      "learner": "sgd_modified_huber",
+      "n_declared": 250000,
+      "cap": 250000
+    },
+    {
+      "id": "covertype_mlp_online",
+      "stage": "b3",
+      "dataset": "covertype",
+      "learner": "mlp_online",
+      "n_declared": 250000,
+      "cap": 250000
+    }
+  ],
+  "immutable_inputs": {
+    "PROTOCOL_FROZEN.md": "06def35faf3a7e28b07bb4aae981dfd732ef1a3e9f9a65a4eaa6e8d30c5a9290",
+    "src/analyze_b3.py": "01c531c98c6ba81aafa967cc086a7bf39e9eed94a762d5a220b4ab9a2030c804",
+    "src/b1b2_estimators.py": "94dcfe88d77b5cea336a7c3bb386537dab5e71f64a622d13e7272a8b402337f2",
+    "src/b3_data.py": "154edd6a9700114fc180c1a72544fe7446358ff796fc7d13fc6ef36d6de191f6",
+    "src/b3_unit.py": "c518f8321acdb2fcb34603e6e9bdceb314c1db4ecd040eb033472ab5ca86654c",
+    "src/durable_runner.py": "e096f528b51b5af592b3854cbbf52a312fee29a27c08ae61182d1fe86aa18b23",
+    "src/memsoftmcc_matched.py": "68490f4a6f6669e37acca132854ff3d04dcde046b69a78b2bb18b5276aff6d20",
+    "src/test_b3.py": "a5126fa5acc6a7635a33186b957f4e17f371dbfa9cf849a1cc3843a92ba33539"
+  },
+  "historical_inputs": {
+    "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/electricity_gaussian_nb.npz": "d93abfdcba1aa3c5417dc6938964f56d4e3fa30d90c52fc9ac6ac9492bd90e00",
+    "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/electricity_sgd_logistic.npz": "eff0bdfc5725c3b9dbdfd3cc99e672faa93aa03307fdbfc0f1e5f01c2f66a7ca",
+    "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/insects_abrupt_balanced_gaussian_nb.npz": "c779c50254c81877dca229e371d099080959218c8fabfcb2568f010d2c6f82f0",
+    "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/insects_abrupt_balanced_sgd_logistic.npz": "32f288b748548d6fe8814f82516c662b7b71788d837e8be15feffee5a9731eed",
+    "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/insects_gradual_balanced_gaussian_nb.npz": "5bf74900546ef5dc61be01a941f5a58273c8de221980ce764b34e5e7fb61cb86",
+    "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/insects_gradual_balanced_sgd_logistic.npz": "99225f422b8795ce2d33385081415ab577e41f00cf7b770c7e9595f15da2d128",
+    "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/ozone_level_gaussian_nb.npz": "2db9a4999da9a5ecc667a889c01ea43b4508f0767762be65752e27746419d2de",
+    "studies/2026-08-26_local_kais_memory_matched/raw/ordered_units/ozone_level_sgd_logistic.npz": "11e25b914b3e67aafa9f9c74ad06ad14fc3e4789250ef2831b8b010d471bf475",
+    "studies/2026-08-26_local_kais_memory_matched/src/memsoftmcc_matched.py": "68490f4a6f6669e37acca132854ff3d04dcde046b69a78b2bb18b5276aff6d20"
+  },
+  "parameters": {
+    "warmup": 500,
+    "horizon": 500,
+    "stride": 500,
+    "learner_seed": 20260826,
+    "windows": [
+      20,
+      40,
+      100,
+      200,
+      500
+    ],
+    "cap": 250000,
+    "learners": [
+      "gaussian_nb",
+      "sgd_logistic",
+      "sgd_modified_huber",
+      "mlp_online"
+    ],
+    "datasets": {
+      "electricity": 45312,
+      "ozone_level": 2536,
+      "insects_abrupt_balanced": 52848,
+      "insects_gradual_balanced": 24150,
+      "weather": 18159,
+      "covertype": 250000,
+      "airlines": 250000,
+      "poker": 250000,
+      "spam": 9324
+    },
+    "external_cache_receipt": {
+      "weather/NEweather_data.csv": "e38ef95890ec0df3daee0493e92e59c38ae1c27cd01c4805367f189d52dfeed9",
+      "weather/NEweather_class.csv": "90f39b754a9c95fc34047beb41752ebeb6fa1cde4e2d03fad3d3c5a46aee360f",
+      "covType/covType.arff": "dd9bb07550768d0a082f30e3ee4a00cedcaf7167b5fe9fda74cb6a8f841ce3fe",
+      "airlines/airlines.arff": "7bfce325159fef5aa11f1618a3dfe0b582973a70c3df08b01949b45ac37cb537",
+      "poker/poker-lsn.arff": "7c395a6d5bdd45155e37cd857f8ae7f5a44175e41361be5dd2e9a7d9a3f66d77",
+      "spam/spam.libsvm": "4b454f20916fe7064be92983175f8566a4cf303568c394bc99648a568ae585f3"
+    },
+    "historical_cache": "<controlled-workspace-parent>/_local_data_cache/softmcc_drift_20260826 (4/4 hashes verified 2026-10-09)"
+  },
+  "unit_timeout_seconds": 3600,
+  "workers": 4,
+  "entry": {
+    "b3": {
+      "module": "b3_unit",
+      "function": "compute_unit"
+    }
+  }
+}

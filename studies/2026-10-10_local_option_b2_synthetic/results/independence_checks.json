@@ -1,0 +1,10 @@
+{
+  "units": 210,
+  "seeds_unique": true,
+  "distinct_p_y_hashes": true,
+  "min_pairwise_max_abs_concept_difference": 0.5080175647332111,
+  "pairs_sharing_concept_vector_and_flip": 0,
+  "pairs_sharing_first_probability": 0,
+  "abrupt_1000_1029_byte_equal_to_historical": true,
+  "pass": true
+}

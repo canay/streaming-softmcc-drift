@@ -1,0 +1,82 @@
+{
+  "operation_id": "OPTION-B-FINISH-20261010",
+  "run_id": "2026-10-10_local_option_b4_working_uq",
+  "primary_cell": {
+    "prevalence": 0.5,
+    "rho": 0.6,
+    "w": 100,
+    "kernel": "fading"
+  },
+  "primary_method": "mbb_andrews",
+  "primary_label": "negative",
+  "primary_cell_methods": {
+    "iid": {
+      "coverage_joint": 0.619140625,
+      "wilson": [
+        0.5763388900542706,
+        0.6601678852617613
+      ],
+      "mean_length_defined": 0.16597856097754532
+    },
+    "hac_l1": {
+      "coverage_joint": 0.7890625,
+      "wilson": [
+        0.7516376331702338,
+        0.8221820839899746
+      ],
+      "mean_length_defined": 0.25244280449889756
+    },
+    "hac_andrews": {
+      "coverage_joint": 0.80078125,
+      "wilson": [
+        0.7640009571653381,
+        0.8330817215013653
+      ],
+      "mean_length_defined": 0.26063620781447183
+    },
+    "mbb_andrews": {
+      "coverage_joint": 1.0,
+      "wilson": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "mean_length_defined": 0.3081311299392966
+    },
+    "mbb_cuberoot": {
+      "coverage_joint": 1.0,
+      "wilson": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "mean_length_defined": 0.2841109792352946
+    },
+    "stationary_andrews": {
+      "coverage_joint": 1.0,
+      "wilson": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "mean_length_defined": 0.308995154219449
+    }
+  },
+  "mid_memory_median_coverage_mbb_andrews": 1.0,
+  "mid_memory_cells": 48,
+  "mid_memory_in_band_count": 0,
+  "bias_correction": {
+    "admissible_cells": 93,
+    "mbb_andrews_guarded_rmse_improving_cells": 0,
+    "stress_cell_ratio_guarded_over_raw": 1.2498940141517154,
+    "label": "negative",
+    "iid_second_order_guarded_improving_cells": 47
+  },
+  "coverage_by_method_median_all_cells": {
+    "iid": 0.6220703125,
+    "hac_l1": 0.748046875,
+    "hac_andrews": 0.76953125,
+    "mbb_andrews": 1.0,
+    "mbb_cuberoot": 0.998046875,
+    "stationary_andrews": 1.0
+  },
+  "n_trajectories_per_cell": 512,
+  "cells": 120
+}

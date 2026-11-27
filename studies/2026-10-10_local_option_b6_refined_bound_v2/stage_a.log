@@ -1,0 +1,10 @@
+{"started_at": "2026-10-10T14:45:23.928180+00:00", "command": ["<user-profile>\\miniforge3\\python.exe", "-B", "<controlled-workspace>\\studies\\2026-10-10_local_option_b6_refined_bound_v2\\src\\b6_hessian_bounds.py", "--out", "<controlled-workspace>\\studies\\2026-10-10_local_option_b6_refined_bound_v2\\results\\hessian_bounds.json"]}
+Traceback (most recent call last):
+  File "<controlled-workspace>\studies\2026-10-10_local_option_b6_refined_bound_v2\src\b6_hessian_bounds.py", line 163, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<controlled-workspace>\studies\2026-10-10_local_option_b6_refined_bound_v2\src\b6_hessian_bounds.py", line 122, in main
+    assert hess_ok and grad_ok, "closed-form derivatives do not match the symbolic derivatives"
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: closed-form derivatives do not match the symbolic derivatives
+{"ended_at": "2026-10-10T14:45:27.935124+00:00", "exit_code": 1, "elapsed_seconds": 4.006914300000062}

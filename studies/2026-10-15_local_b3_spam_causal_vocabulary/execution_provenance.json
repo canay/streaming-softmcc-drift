@@ -1,0 +1,29 @@
+{
+  "run_label": "2026-10-15_local_b3_spam_causal_vocabulary",
+  "status": "verified",
+  "verified_at": "2026-10-15T15:47:03.055333+00:00",
+  "completed_units": null,
+  "environment": {
+    "python": "3.12.7 (main, Oct 16 2024, 00:21:24) [MSC v.1929 64 bit (AMD64)]",
+    "os": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.0",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.0",
+      "psutil": "7.2.2",
+      "sympy": null,
+      "mpmath": null
+    }
+  },
+  "original_file_manifest_sha256": "d72f6266551e9ac79ea150b5bc593b90ea749779f9102127cd82fc1c55b32f8e",
+  "shipped_files": 24,
+  "shipped_byte_identical": 10,
+  "shipped_with_declared_substitutions": 14,
+  "not_shipped": {
+    "sample_level_npz_files": 4,
+    "sample_level_npz_bytes": 3743314,
+    "note": "Sample-level trajectory files, checkpoints, heartbeats, transcripts and logs are not distributed; each shipped unit record names its trajectory file and SHA-256."
+  },
+  "public_copy_scope": "Run labels, path roots, host labels and administrative references are substituted in the public copies; numbers, seeds, thresholds and function bodies are unchanged. PUBLIC_COPY_PROVENANCE.json lists both hashes per file."
+}

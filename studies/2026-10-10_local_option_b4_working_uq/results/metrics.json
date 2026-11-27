@@ -1,0 +1,19 @@
+{
+  "primary": "negative",
+  "produced_metrics": [
+    "coverage_joint",
+    "coverage_conditional",
+    "mean_length_defined",
+    "rmse",
+    "support_fraction"
+  ],
+  "produced_baselines": [
+    "iid_delta",
+    "hac_l1_delta",
+    "hac_andrews_delta",
+    "mbb_andrews",
+    "mbb_cuberoot",
+    "stationary_andrews",
+    "iid_second_order_correction"
+  ]
+}

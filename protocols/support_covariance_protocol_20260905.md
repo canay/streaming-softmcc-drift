@@ -1,13 +1,13 @@
 # Destek ve kovaryans takip protokolü
 
-2026-09-05 02:04 +03:00;Codex;gpt-6-astra xhigh;SOFTMCC-COMPLETION-20260905
+2026-09-05 02:04 +03:00;not published;not published;SOFTMCC-COMPLETION-20260905
 
 ## Material Passport
 
 Type: code_experiment_plan. Status: prospective_draft_before_scientific_generation.
-Run: `2026-09-05_codex_vps_support_covariance`. Change: `MCC-DRIFT-20260905-SUPPORT`.
+Run: `2026-09-05_vps_support_covariance`. Change: `MCC-DRIFT-20260905-SUPPORT`.
 Öncül: `MCC-DRIFT-20260904-DEPENDENCE`, ACCEPT. Önceki 384 blok ve birincil hüküm değişmez.
-Yetki: kullanıcının 5 Eylül deneyleri tamamlama, audit ve gerekli revizyonları uygulama talebi. Ayrı agent veya bağımsız Claude turu iddiası yoktur.
+Yetki: kullanıcının 5 Eylül deneyleri tamamlama, audit ve gerekli revizyonları uygulama talebi. Ayrı agent veya bağımsız inceleme turu iddiası yoktur.
 
 ## Yakın literatür ve test edilebilir fark
 

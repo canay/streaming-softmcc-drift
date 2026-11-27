@@ -1,0 +1,59 @@
+{
+  "arm": "b6",
+  "operation_id": "OPTION-B-FINISH-20261010",
+  "run_id": "2026-10-10_local_option_b6_refined_bound_v3",
+  "protocol": "PROTOCOL_FROZEN.md",
+  "protocol_sha256": "d6b75b221d086f99c87b574d4cd764d6675ed9f3149dc47ace13af20af899bac",
+  "change_id": "MCC-DRIFT-20261010-B6-REFINED-BOUND",
+  "jobs": [
+    {
+      "id": "stage_a_hessian_bounds",
+      "stage": "b6_constants",
+      "interpreter": "system_python_sympy_mpmath",
+      "script": "b6_hessian_bounds.py"
+    },
+    {
+      "id": "stage_b_simulation",
+      "stage": "b6_simulate",
+      "interpreter": "dedicated_py3127",
+      "script": "b6_simulate.py"
+    }
+  ],
+  "immutable_inputs": {
+    "PROTOCOL_FROZEN.md": "d6b75b221d086f99c87b574d4cd764d6675ed9f3149dc47ace13af20af899bac",
+    "src/b6_hessian_bounds.py": "c15c651060b06f490009f7e6296feea252a9d1b522f61916f0491e11ac6fc2bd",
+    "src/b6_simulate.py": "f6260aa75f776a75c619752a71a45658791df1587c6446673ce3a3dfcf4ff252"
+  },
+  "historical_inputs": {
+    "studies/2026-08-26_local_kais_memory_matched/src/verify_theory.py": "2401f689e335a9b5f4a65d50528a32fe863f0f9a7b476b143e8a1886c38a35f2",
+    "studies/2026-08-26_local_kais_memory_matched_reclosure/evidence/theory_verification.json": "8c4c0f88b86f85f0fc94543677d81a10f476bf166729630a4a9849bd01d13824"
+  },
+  "parameters": {
+    "theta0": [
+      0.5,
+      0.5,
+      0.375
+    ],
+    "theta1": [
+      0.5,
+      0.5,
+      0.275
+    ],
+    "delta": 0.1,
+    "alpha": 0.05,
+    "tau": 3000,
+    "reps": 400,
+    "seed": 20261010,
+    "windows": [
+      20,
+      40,
+      100,
+      200,
+      500
+    ],
+    "subdivisions": 12
+  },
+  "unit_timeout_seconds": 900,
+  "workers": 1,
+  "entry": {}
+}

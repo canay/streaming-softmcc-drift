@@ -1,0 +1,20 @@
+{
+  "primary_label": "fixed_better",
+  "n_units": 120,
+  "produced_metrics": [
+    "MATE",
+    "tail_gap",
+    "trace_sd",
+    "undefined_rate",
+    "adwin_width",
+    "alarm_count"
+  ],
+  "produced_baselines": [
+    "cumulative",
+    "matched_window",
+    "matched_fading",
+    "adwin_softmcc",
+    "ddm_reset",
+    "ph_reset"
+  ]
+}

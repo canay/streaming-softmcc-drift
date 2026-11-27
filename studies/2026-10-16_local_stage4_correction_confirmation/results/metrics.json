@@ -1,0 +1,14 @@
+{
+  "primary": "confirmed",
+  "produced_metrics": [
+    "E1_raw_bias",
+    "E2_corrected_bias",
+    "E3_magnitude_reduction",
+    "E4_per_unit_abs_change",
+    "E5_trace_sd_ratio"
+  ],
+  "produced_baselines": [
+    "raw_window_estimator",
+    "plug_in_corrected_estimator"
+  ]
+}

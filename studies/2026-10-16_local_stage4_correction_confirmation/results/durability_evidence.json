@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": "20261016T135725_34968",
+   "planned": 100,
+   "skipped": 0,
+   "blocks_run": 2,
+   "first": [
+    "b000",
+    "b001"
+   ],
+   "argv_interrupt": true
+  },
+  {
+   "attempt": "20261016T135740_37648",
+   "planned": 100,
+   "skipped": 2,
+   "blocks_run": 98,
+   "first": [
+    "b002",
+    "b003"
+   ],
+   "argv_interrupt": false
+  }
+ ],
+ "blocks_with_two_advancing_heartbeats": 100,
+ "blocks_total": 100,
+ "distinct_blocks": 100,
+ "blocks_run_twice": [],
+ "pass": true
+}

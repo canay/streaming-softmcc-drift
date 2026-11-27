@@ -1,0 +1,67 @@
+{
+  "schema_version": 3,
+  "freeze_id": "2026-10-10_local_option_b2_synthetic",
+  "run_id": "2026-10-10_local_option_b2_synthetic",
+  "status": "prospectively_frozen",
+  "lineage": {
+    "candidate": {
+      "path": "studies/2026-10-10_local_option_b2_synthetic/freeze/candidate.json",
+      "sha256": "db31fa1950971e966a7a62c87caa7176cff09a7cea0510c2e5c377fa816e0015",
+      "size_bytes": 2638
+    },
+    "review": {
+      "path": "studies/2026-10-10_local_option_b2_synthetic/freeze/review.json",
+      "sha256": "da2524025261f2da3c310e07788e95d9941241b5b53d7480715dbccf6e525bb0",
+      "size_bytes": 448,
+      "binds_candidate_sha256": "db31fa1950971e966a7a62c87caa7176cff09a7cea0510c2e5c377fa816e0015"
+    },
+    "decision": {
+      "path": "studies/2026-10-10_local_option_b2_synthetic/freeze/decision.json",
+      "sha256": "fe9fd5235b1288f1f7b0b793e195d6f3d454435b8a305beaae202f471900610e",
+      "size_bytes": 254,
+      "binds_review_sha256": "da2524025261f2da3c310e07788e95d9941241b5b53d7480715dbccf6e525bb0"
+    },
+    "final": {
+      "path": "studies/2026-10-10_local_option_b2_synthetic/freeze/final.json",
+      "sha256": "366b59258fe901756369dbd78c42bceb6b278b86d7a828ca35886110cc812a2b",
+      "size_bytes": 282,
+      "binds_candidate_sha256": "db31fa1950971e966a7a62c87caa7176cff09a7cea0510c2e5c377fa816e0015",
+      "binds_decision_sha256": "fe9fd5235b1288f1f7b0b793e195d6f3d454435b8a305beaae202f471900610e"
+    }
+  },
+  "design_contract": {
+    "required_metrics": [
+      "MATE",
+      "tail_gap",
+      "trace_sd",
+      "undefined_rate",
+      "closure_percent"
+    ],
+    "required_baselines": [
+      "cumulative",
+      "matched_window",
+      "matched_fading"
+    ],
+    "evaluator_semantics": {
+      "applicability": "not_applicable",
+      "not_applicable_reason": "Estimator tracking experiment on synthetic and stored prequential streams; no multi-mode policy simulation or intervention attribution."
+    }
+  },
+  "post_gate_continuation": {
+    "confirmatory_on_primary_fail": "forbidden",
+    "primary_verdict_immutable": true,
+    "exploratory_result_may_upgrade_primary_verdict": false,
+    "exploratory_result_may_raise_claim_level": false,
+    "hard_stops": [
+      "ethics",
+      "license",
+      "leakage",
+      "invalid_data",
+      "resource_ceiling"
+    ],
+    "exploratory_non_rescue": {
+      "authorization": "none"
+    },
+    "prospective_contract_sha256": "db31fa1950971e966a7a62c87caa7176cff09a7cea0510c2e5c377fa816e0015"
+  }
+}

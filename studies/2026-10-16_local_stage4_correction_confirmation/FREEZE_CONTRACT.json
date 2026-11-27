@@ -1,0 +1,66 @@
+{
+  "schema_version": 3,
+  "freeze_id": "2026-10-16_local_stage4_correction_confirmation",
+  "run_id": "2026-10-16_local_stage4_correction_confirmation",
+  "status": "prospectively_frozen",
+  "lineage": {
+    "candidate": {
+      "path": "studies/2026-10-16_local_stage4_correction_confirmation/freeze/candidate.json",
+      "sha256": "612490b179b1c1903f848303b341d28a375a2d70daa84a61696e18af0933b854",
+      "size_bytes": 2284
+    },
+    "review": {
+      "path": "studies/2026-10-16_local_stage4_correction_confirmation/freeze/review.json",
+      "sha256": "3cab7d7058edd25458287bfd6e434dff306ae5e490150bfb0694640f30a63aef",
+      "size_bytes": 594,
+      "binds_candidate_sha256": "612490b179b1c1903f848303b341d28a375a2d70daa84a61696e18af0933b854"
+    },
+    "decision": {
+      "path": "studies/2026-10-16_local_stage4_correction_confirmation/freeze/decision.json",
+      "sha256": "0cf22cdce596c14c6df8bc2e470e0752420ad11ee7f832486e7e5c779d2e06f5",
+      "size_bytes": 397,
+      "binds_review_sha256": "3cab7d7058edd25458287bfd6e434dff306ae5e490150bfb0694640f30a63aef"
+    },
+    "final": {
+      "path": "studies/2026-10-16_local_stage4_correction_confirmation/freeze/final.json",
+      "sha256": "294d18b01d8f595da18915c46b2189b73a120ca93ce2e6c93cf57e86f1e09ab7",
+      "size_bytes": 282,
+      "binds_candidate_sha256": "612490b179b1c1903f848303b341d28a375a2d70daa84a61696e18af0933b854",
+      "binds_decision_sha256": "0cf22cdce596c14c6df8bc2e470e0752420ad11ee7f832486e7e5c779d2e06f5"
+    }
+  },
+  "design_contract": {
+    "required_metrics": [
+      "E1_raw_bias",
+      "E2_corrected_bias",
+      "E3_magnitude_reduction",
+      "E4_per_unit_abs_change",
+      "E5_trace_sd_ratio"
+    ],
+    "required_baselines": [
+      "raw_window_estimator",
+      "plug_in_corrected_estimator"
+    ],
+    "evaluator_semantics": {
+      "applicability": "not_applicable",
+      "not_applicable_reason": "Estimator bias evaluation on synthetic stationary streams; no policy simulation or intervention attribution."
+    }
+  },
+  "post_gate_continuation": {
+    "confirmatory_on_primary_fail": "forbidden",
+    "primary_verdict_immutable": true,
+    "exploratory_result_may_upgrade_primary_verdict": false,
+    "exploratory_result_may_raise_claim_level": false,
+    "hard_stops": [
+      "ethics",
+      "license",
+      "leakage",
+      "invalid_data",
+      "resource_ceiling"
+    ],
+    "exploratory_non_rescue": {
+      "authorization": "none"
+    },
+    "prospective_contract_sha256": "612490b179b1c1903f848303b341d28a375a2d70daa84a61696e18af0933b854"
+  }
+}

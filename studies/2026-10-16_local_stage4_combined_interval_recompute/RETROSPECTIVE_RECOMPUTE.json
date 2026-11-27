@@ -1,0 +1,53 @@
+{
+ "schema_version": 1,
+ "evidence_kind": "retrospective-recompute",
+ "gate_effect": "ADVISORY",
+ "produced_after_results": true,
+ "prospective_freeze_attested": false,
+ "operation_id": "SOFTMCC-ROUND-B-INTERVAL-RECOMPUTE-20261016",
+ "change_id": "MCC-DRIFT-20261016-STAGE4-COMBINED-INTERVALS",
+ "original_results_at": "2026-08-27T14:24:00+03:00",
+ "original_results_at_source": "member time stamp of 2026-08-27_local_finite_ess_bias/evidence/stage4_combined_k5.json in G:/My Drive/YEDEK/EXPERIMENT_DATA/SCI-softmcc_drift/experiments.zip (2026-08-27 14:24, local time of host <workstation>, +03:00)",
+ "recomputed_at": "2026-10-16T12:23:33Z",
+ "original_run_manifests": [
+  {
+   "path": "studies/2026-08-27_local_finite_ess_bias/RUN_MANIFEST.json",
+   "sha256": "7d8da9f5bb44e7097435c55ae0ba0fa0dd4f425fae7824dc3e9c77ec35731ef7"
+  }
+ ],
+ "recompute_run_manifest": {
+  "path": "studies/2026-10-16_local_stage4_combined_interval_recompute/RUN_MANIFEST.json",
+  "sha256": "8739627bff4f5df06280642de66bb1f62919ea2c7f9226c8531c27c9a3cafff6"
+ },
+ "evidence_artifacts": [
+  {
+   "path": "studies/2026-10-16_local_stage4_combined_interval_recompute/results/analysis.json",
+   "sha256": "872c669bfd5eff52571450dcbb2614fdb88c6afa7f9295c050ee40ee6f53cbd7"
+  },
+  {
+   "path": "studies/2026-10-16_local_stage4_combined_interval_recompute/results/intervals.csv",
+   "sha256": "14b79a2ea1cad5ac30eff9ad1eeadccb4eb8bb11c90c7c02209205f39dcfd55b"
+  },
+  {
+   "path": "studies/2026-10-16_local_stage4_combined_interval_recompute/src/recompute_stage4_intervals.py",
+   "sha256": "9a1dc08f0f1a960dd5e2d5a8c549924ba9c4898d08295f5c3a3158de9dd5d6c9"
+  },
+  {
+   "path": "studies/2026-10-16_local_stage4_combined_interval_recompute/transcript.log",
+   "sha256": "12452d4c9592995675ebd28e0399e5ca9798f8398ce5b3ba0c87add27766fe05"
+  },
+  {
+   "path": "studies/2026-10-16_local_stage4_combined_interval_recompute/RETROSPECTIVE_ANALYSIS_PLAN.md",
+   "sha256": "a248e5fecd6ea546caa47cfe1fd5983c556101a1b38e36f467a53283b46c0329"
+  }
+ ],
+ "diagnostics": {
+  "missing_original_artifacts": [
+   "the producer (script or command) of stage4_combined_k5.json and its resampling seed: absent from the project tree, both backup archives, the local session transcripts and the Syncthing version store",
+   "no stored values for the 2500-unit raw and corrected bias intervals and the 2500-unit per-unit absolute-deviation change that the manuscript reports"
+  ],
+  "platform_differences": "Same dedicated Python 3.12.7 / NumPy 2.3.5 / SciPy 1.18.0 interpreter that reproduced analyze_stage4.py bit for bit in the B5c replay; original host <workstation>, this run <workstation>; lineage preflight SAME_ENV.",
+  "interpretation_boundary": "Recomputes the 2500-unit Stage 4 interval inference from stored unit outputs under a plan locked before computation; point estimates reproduce exactly and archived endpoints within Monte Carlo error; on the 500 units named by the locked addendum the reduction interval includes zero, so the 2500-unit result is not a locked confirmatory test."
+ },
+ "method_or_threshold_changed": false
+}

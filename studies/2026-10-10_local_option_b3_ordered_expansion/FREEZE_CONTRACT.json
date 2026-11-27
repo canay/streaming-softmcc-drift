@@ -1,0 +1,72 @@
+{
+  "schema_version": 3,
+  "freeze_id": "2026-10-10_local_option_b3_ordered_expansion",
+  "run_id": "2026-10-10_local_option_b3_ordered_expansion",
+  "status": "prospectively_frozen",
+  "lineage": {
+    "candidate": {
+      "path": "studies/2026-10-10_local_option_b3_ordered_expansion/freeze/candidate.json",
+      "sha256": "3d10b587c88a7c52f5d6c45306e510d5216a27910fd732f5fadc8b519022ffef",
+      "size_bytes": 2483
+    },
+    "review": {
+      "path": "studies/2026-10-10_local_option_b3_ordered_expansion/freeze/review.json",
+      "sha256": "17ecf49c219c52c573be4f8b13f8681e2f1be8c8d26c2659b78bacf90960ba2f",
+      "size_bytes": 413,
+      "binds_candidate_sha256": "3d10b587c88a7c52f5d6c45306e510d5216a27910fd732f5fadc8b519022ffef"
+    },
+    "decision": {
+      "path": "studies/2026-10-10_local_option_b3_ordered_expansion/freeze/decision.json",
+      "sha256": "c675cacae9192e8987bd567be11f7fd59af1abef9e49af583dd9cbbfa273d693",
+      "size_bytes": 273,
+      "binds_review_sha256": "17ecf49c219c52c573be4f8b13f8681e2f1be8c8d26c2659b78bacf90960ba2f"
+    },
+    "final": {
+      "path": "studies/2026-10-10_local_option_b3_ordered_expansion/freeze/final.json",
+      "sha256": "8c4055b19990f0caa573417f907ce450c8d383d225ec2abdd8a3181396b8e3bd",
+      "size_bytes": 282,
+      "binds_candidate_sha256": "3d10b587c88a7c52f5d6c45306e510d5216a27910fd732f5fadc8b519022ffef",
+      "binds_decision_sha256": "c675cacae9192e8987bd567be11f7fd59af1abef9e49af583dd9cbbfa273d693"
+    }
+  },
+  "design_contract": {
+    "required_metrics": [
+      "mean_future_gap",
+      "n_valid_anchors",
+      "eligible_half_rule",
+      "support_label",
+      "direction_counts",
+      "adwin_width",
+      "alarm_count"
+    ],
+    "required_baselines": [
+      "cumulative",
+      "matched_window",
+      "matched_fading",
+      "adwin_softmcc",
+      "ddm_reset",
+      "ph_reset"
+    ],
+    "evaluator_semantics": {
+      "applicability": "not_applicable",
+      "not_applicable_reason": "Monitoring estimators on ordered prequential streams; no policy simulation or intervention attribution."
+    }
+  },
+  "post_gate_continuation": {
+    "confirmatory_on_primary_fail": "forbidden",
+    "primary_verdict_immutable": true,
+    "exploratory_result_may_upgrade_primary_verdict": false,
+    "exploratory_result_may_raise_claim_level": false,
+    "hard_stops": [
+      "ethics",
+      "license",
+      "leakage",
+      "invalid_data",
+      "resource_ceiling"
+    ],
+    "exploratory_non_rescue": {
+      "authorization": "none"
+    },
+    "prospective_contract_sha256": "3d10b587c88a7c52f5d6c45306e510d5216a27910fd732f5fadc8b519022ffef"
+  }
+}

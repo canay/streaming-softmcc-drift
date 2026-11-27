@@ -1,0 +1,16 @@
+{
+  "primary_label": "supported",
+  "n_units": 210,
+  "produced_metrics": [
+    "MATE",
+    "tail_gap",
+    "trace_sd",
+    "undefined_rate",
+    "closure_percent"
+  ],
+  "produced_baselines": [
+    "cumulative",
+    "matched_window",
+    "matched_fading"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "freeze_id": "2026-10-10_local_option_b1_adaptive",
+  "run_id": "2026-10-10_local_option_b1_adaptive",
+  "status": "prospectively_frozen",
+  "lineage": {
+    "candidate": {
+      "path": "studies/2026-10-10_local_option_b1_adaptive/freeze/candidate.json",
+      "sha256": "026b9e38e423d38f8a061f5eeec8a311964e7317cfe1309b0e0c57ec2c059d8c",
+      "size_bytes": 2699
+    },
+    "review": {
+      "path": "studies/2026-10-10_local_option_b1_adaptive/freeze/review.json",
+      "sha256": "e9c7c20e4284884e95533e603c7277de1fb89118df71b1356ea42d59c7978324",
+      "size_bytes": 448,
+      "binds_candidate_sha256": "026b9e38e423d38f8a061f5eeec8a311964e7317cfe1309b0e0c57ec2c059d8c"
+    },
+    "decision": {
+      "path": "studies/2026-10-10_local_option_b1_adaptive/freeze/decision.json",
+      "sha256": "239d80b706b24ec2f22613cecd64779ff0c986be67a6257b95d0cb96c10e9540",
+      "size_bytes": 254,
+      "binds_review_sha256": "e9c7c20e4284884e95533e603c7277de1fb89118df71b1356ea42d59c7978324"
+    },
+    "final": {
+      "path": "studies/2026-10-10_local_option_b1_adaptive/freeze/final.json",
+      "sha256": "3de14dc24b8258c9a22b5f3053f94c52e4d491dd1cb8ac1120a737feb66a47bf",
+      "size_bytes": 282,
+      "binds_candidate_sha256": "026b9e38e423d38f8a061f5eeec8a311964e7317cfe1309b0e0c57ec2c059d8c",
+      "binds_decision_sha256": "239d80b706b24ec2f22613cecd64779ff0c986be67a6257b95d0cb96c10e9540"
+    }
+  },
+  "design_contract": {
+    "required_metrics": [
+      "MATE",
+      "tail_gap",
+      "trace_sd",
+      "undefined_rate",
+      "adwin_width",
+      "alarm_count"
+    ],
+    "required_baselines": [
+      "cumulative",
+      "matched_window",
+      "matched_fading",
+      "adwin_softmcc",
+      "ddm_reset",
+      "ph_reset"
+    ],
+    "evaluator_semantics": {
+      "applicability": "not_applicable",
+      "not_applicable_reason": "Estimator tracking experiment on synthetic and stored prequential streams; no multi-mode policy simulation or intervention attribution."
+    }
+  },
+  "post_gate_continuation": {
+    "confirmatory_on_primary_fail": "forbidden",
+    "primary_verdict_immutable": true,
+    "exploratory_result_may_upgrade_primary_verdict": false,
+    "exploratory_result_may_raise_claim_level": false,
+    "hard_stops": [
+      "ethics",
+      "license",
+      "leakage",
+      "invalid_data",
+      "resource_ceiling"
+    ],
+    "exploratory_non_rescue": {
+      "authorization": "none"
+    },
+    "prospective_contract_sha256": "026b9e38e423d38f8a061f5eeec8a311964e7317cfe1309b0e0c57ec2c059d8c"
+  }
+}

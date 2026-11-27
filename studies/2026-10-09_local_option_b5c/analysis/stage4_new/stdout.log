@@ -1,0 +1,25 @@
+================================================================================================
+ASAMA 4 — tak-calistir yanlilik duzeltmesi, pencere cekirdegi, 500 birim
+  C_hat her degerlendirme noktasinda AGIRLIKLI ORNEKLEM momentlerinden; populasyon bilgisi kullanilmadi
+================================================================================================
+
+w        ham yanlilik    duzeltilmis     azalma         ham SD      duz. SD SD bedeli
+------------------------------------------------------------------------------------------------
+20          -0.006492      +0.000774      88.1%        0.10896      0.10953    1.01x
+40          -0.002825      +0.000489      82.7%        0.07555      0.07573    1.00x
+100         -0.000955      +0.000300      68.6%        0.04735      0.04740    1.00x
+200         -0.000417      +0.000199      52.4%        0.03129      0.03130    1.00x
+500         +0.000086      +0.000330    -283.2%        0.01655      0.01655    1.00x
+
+Duzeltilmis tahmin edicinin CI'lari (sifiri iceriyorsa yanlilik kapanmis demektir):
+  w=20   ham [-0.009536, -0.003459] sifiri disliyor | duzeltilmis [-0.002289, +0.003799] sifiri ICERIYOR
+  w=40   ham [-0.004949, -0.000738] sifiri disliyor | duzeltilmis [-0.001636, +0.002585] sifiri ICERIYOR
+  w=100  ham [-0.002317, +0.000449] sifiri ICERIYOR | duzeltilmis [-0.001064, +0.001702] sifiri ICERIYOR
+  w=200  ham [-0.001707, +0.000914] sifiri ICERIYOR | duzeltilmis [-0.001092, +0.001531] sifiri ICERIYOR
+  w=500  ham [-0.001081, +0.001292] sifiri ICERIYOR | duzeltilmis [-0.000838, +0.001535] sifiri ICERIYOR
+
+H5 karari (w=20 ve w=40'ta mutlak yanlilik azaldi mi):
+  w=20   eslesmis |duzeltilmis|-|ham| = -0.000546  [-0.001167, +0.000078]  -> ayirt edilemez
+  w=40   eslesmis |duzeltilmis|-|ham| = -0.000018  [-0.000309, +0.000263]  -> ayirt edilemez
+
+  K5: ATESLEDI - duzeltme pratik degil

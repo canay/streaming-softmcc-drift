@@ -1,0 +1,18 @@
+{
+  "block": "b006",
+  "elapsed_seconds": 8.067238199990243,
+  "n_units": 50,
+  "output": "raw/blocks/b006.json",
+  "seeds": [
+    7300,
+    7349
+  ],
+  "sha256": "1ed0cb5bfc36e8747fd958155e6175fe61496554ac6159d1a9219325ffcd834e",
+  "window_counts": {
+    "100": 50,
+    "20": 50,
+    "200": 50,
+    "40": 50,
+    "500": 50
+  }
+}

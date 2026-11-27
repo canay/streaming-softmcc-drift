@@ -1,0 +1,16 @@
+{
+  "python": "3.12.7 (main, Oct 16 2024, 00:21:24) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "<user-profile>\\.local\\share\\softmcc-drift-envs\\optionb-py3127\\Scripts\\python.exe",
+  "host": "<workstation>",
+  "os": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.0",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.0",
+    "psutil": "7.2.2",
+    "sympy": null,
+    "mpmath": null
+  },
+  "timestamp": "2026-10-10T14:40:50.675330+00:00"
+}

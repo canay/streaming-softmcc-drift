@@ -1,0 +1,72 @@
+{
+  "schema_version": 3,
+  "freeze_id": "2026-10-15_local_b3_spam_causal_vocabulary",
+  "run_id": "2026-10-15_local_b3_spam_causal_vocabulary",
+  "status": "prospectively_frozen",
+  "lineage": {
+    "candidate": {
+      "path": "studies/2026-10-15_local_b3_spam_causal_vocabulary/freeze/candidate.json",
+      "sha256": "c3c8555764641c64ade60a317f870463cc5db3ee7082ff4c5fbd5d8e3ebd66be",
+      "size_bytes": 2588
+    },
+    "review": {
+      "path": "studies/2026-10-15_local_b3_spam_causal_vocabulary/freeze/review.json",
+      "sha256": "ef18eb3f6ce79a2b787c8f2d79aba98de7d8cddbebba36e7dab184734ddf20e2",
+      "size_bytes": 472,
+      "binds_candidate_sha256": "c3c8555764641c64ade60a317f870463cc5db3ee7082ff4c5fbd5d8e3ebd66be"
+    },
+    "decision": {
+      "path": "studies/2026-10-15_local_b3_spam_causal_vocabulary/freeze/decision.json",
+      "sha256": "70f81bdef7898cfec7867ca161bcbd3c90723a3f9ab981c3c35ad77c7647789e",
+      "size_bytes": 359,
+      "binds_review_sha256": "ef18eb3f6ce79a2b787c8f2d79aba98de7d8cddbebba36e7dab184734ddf20e2"
+    },
+    "final": {
+      "path": "studies/2026-10-15_local_b3_spam_causal_vocabulary/freeze/final.json",
+      "sha256": "4778afccfc7250f86f0f1aa4bf648a715df32964bce67e6a69ee595ee8617d97",
+      "size_bytes": 282,
+      "binds_candidate_sha256": "c3c8555764641c64ade60a317f870463cc5db3ee7082ff4c5fbd5d8e3ebd66be",
+      "binds_decision_sha256": "70f81bdef7898cfec7867ca161bcbd3c90723a3f9ab981c3c35ad77c7647789e"
+    }
+  },
+  "design_contract": {
+    "required_metrics": [
+      "mean_future_gap",
+      "n_valid_anchors",
+      "eligible_half_rule",
+      "support_label",
+      "direction_counts",
+      "adwin_width",
+      "alarm_count"
+    ],
+    "required_baselines": [
+      "cumulative",
+      "matched_window",
+      "matched_fading",
+      "adwin_softmcc",
+      "ddm_reset",
+      "ph_reset"
+    ],
+    "evaluator_semantics": {
+      "applicability": "not_applicable",
+      "not_applicable_reason": "Monitoring estimators on ordered prequential streams; no policy simulation or intervention attribution."
+    }
+  },
+  "post_gate_continuation": {
+    "confirmatory_on_primary_fail": "forbidden",
+    "primary_verdict_immutable": true,
+    "exploratory_result_may_upgrade_primary_verdict": false,
+    "exploratory_result_may_raise_claim_level": false,
+    "hard_stops": [
+      "ethics",
+      "license",
+      "leakage",
+      "invalid_data",
+      "resource_ceiling"
+    ],
+    "exploratory_non_rescue": {
+      "authorization": "none"
+    },
+    "prospective_contract_sha256": "c3c8555764641c64ade60a317f870463cc5db3ee7082ff4c5fbd5d8e3ebd66be"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "arm": "b3_spam_causal_vocabulary",
+  "operation_id": "SOFTMCC-ROUND-B-APPLY-A-20261015",
+  "run_id": "2026-10-15_local_b3_spam_causal_vocabulary",
+  "protocol": "PROTOCOL_FROZEN.md",
+  "protocol_sha256": "5e8893d95d9187e2d92f398985fec4852b578a44b43458320278b85914f9fd6a",
+  "change_id": "MCC-DRIFT-20261015-B3-SPAM-CAUSAL-VOCABULARY",
+  "jobs": [
+    {
+      "id": "spam_gaussian_nb",
+      "stage": "b3",
+      "dataset": "spam",
+      "learner": "gaussian_nb",
+      "n_declared": 9324
+    },
+    {
+      "id": "spam_sgd_logistic",
+      "stage": "b3",
+      "dataset": "spam",
+      "learner": "sgd_logistic",
+      "n_declared": 9324
+    },
+    {
+      "id": "spam_sgd_modified_huber",
+      "stage": "b3",
+      "dataset": "spam",
+      "learner": "sgd_modified_huber",
+      "n_declared": 9324
+    },
+    {
+      "id": "spam_mlp_online",
+      "stage": "b3",
+      "dataset": "spam",
+      "learner": "mlp_online",
+      "n_declared": 9324
+    }
+  ],
+  "immutable_inputs": {
+    "PROTOCOL_FROZEN.md": "5e8893d95d9187e2d92f398985fec4852b578a44b43458320278b85914f9fd6a",
+    "src/analyze_b3.py": "01c531c98c6ba81aafa967cc086a7bf39e9eed94a762d5a220b4ab9a2030c804",
+    "src/b1b2_estimators.py": "94dcfe88d77b5cea336a7c3bb386537dab5e71f64a622d13e7272a8b402337f2",
+    "src/b3_data.py": "12b5f608f9b7b3b13a31642ac3556f51a84cb3057de73f1250356fd0efe0004e",
+    "src/b3_unit.py": "c518f8321acdb2fcb34603e6e9bdceb314c1db4ecd040eb033472ab5ca86654c",
+    "src/durable_runner.py": "e096f528b51b5af592b3854cbbf52a312fee29a27c08ae61182d1fe86aa18b23",
+    "src/memsoftmcc_matched.py": "68490f4a6f6669e37acca132854ff3d04dcde046b69a78b2bb18b5276aff6d20",
+    "src/test_b3.py": "a5126fa5acc6a7635a33186b957f4e17f371dbfa9cf849a1cc3843a92ba33539"
+  },
+  "historical_inputs": {
+    "studies/2026-10-10_local_option_b3_ordered_expansion/PROTOCOL_FROZEN.md": "06def35faf3a7e28b07bb4aae981dfd732ef1a3e9f9a65a4eaa6e8d30c5a9290",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/SHA256SUMS.txt": "54b6d557afd9d2afecba445c15682d73cd6ae12a3ff4f636a09488d616d149f9",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/results/analysis.json": "7f54eeddd706d4ec4a5907b5606a5bdec8011da770c801ded904ea19f803d87f",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/results/analysis_amendment_a1.json": "e79c24b2b4d0edf404b2ec617fd248c094a5aa23a8c5b0e285645d12517d1b0f",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/results/strata.csv": "01f02e93f653648d87a7850904e89b7f86bf6d7d959d94d1ca01ad9dcb95e920",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/results/paired_common_valid.csv": "31fe3bb9f60685ab23b5fc4238e4cffc722751e11e8dd17821371cef3c4796bc",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/RUN_MANIFEST.json": "0447dadb3479a686a4207cd477a7ba900903603ba31da97586869e85eb4ae763",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/airlines_gaussian_nb.json": "b25517b2ced3f68f8fdedec64093123efe710d98f73b2dfc9bebc415ad397742",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/airlines_mlp_online.json": "6a596f3799bc25cb882a9557c5eafc1e7a2d9b320d40543e9d1db6a3316377ee",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/airlines_sgd_logistic.json": "f41b3d8f842f459e5b17d49ee0d402768fcc8dacdf00cd2df6d0003a4fef8cae",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/airlines_sgd_modified_huber.json": "2ff51999410a6513bfea90aec2068450eff041e29cebe3890d74158f1d34f71c",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/covertype_gaussian_nb.json": "91c0aa6d97b8444d5dc2847e3876f7f1e5b689334c624307b5b73da9ae0c869d",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/covertype_mlp_online.json": "c054b0525ef8f17dbcff0bf12b92942bb38414030c9ef59e4f8978946499d212",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/covertype_sgd_logistic.json": "50750e2701557e3702e35bdd35907138da93c0e0c386e44d4f7a62ee25b64e5a",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/covertype_sgd_modified_huber.json": "5563c3e060b6493c01e1ca566924c96c5b47de55854d287745e15b1581cfdcc2",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/electricity_gaussian_nb.json": "6804695a056029d3d4ef65a2a244f0176d49391695f20e15aae41fcafe6b1389",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/electricity_mlp_online.json": "2bc1ff959024c8e8408428c5166d14af4fef497b2a82fde196994d14bd8377c8",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/electricity_sgd_logistic.json": "e89fac7d803ac7d6d24a667ca3e80d8d224f72c52837732584c0882b80e7abc0",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/electricity_sgd_modified_huber.json": "0a21f819044205639bdb53d0ba627b7e24ff1a1b5bf5fa964ab4c777ffddc8f1",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/insects_abrupt_balanced_gaussian_nb.json": "01ab27a5cb8d1cbf699f6780f9f0b651f7f56786e33fa3c4076a94a48aa02921",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/insects_abrupt_balanced_mlp_online.json": "1a84719560b58dcf9c49b8ff3f54053cf04ceeff7bcff30496da035c5e3fabca",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/insects_abrupt_balanced_sgd_logistic.json": "a6f7e8d1b9366e7f2cea5a629cbae256b48f9e2d7e4865622c5717b319bc3704",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/insects_abrupt_balanced_sgd_modified_huber.json": "2dc321709cdaea9ef44352633cd8e294ba7b7798aed2d060bda1e23a00d2ee9d",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/insects_gradual_balanced_gaussian_nb.json": "95cddfa071044419cf46a32d972c0a3a498634280086e2da3bb8dc4b0a84971c",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/insects_gradual_balanced_mlp_online.json": "d0dcec5e69ec365a6f895f0833b2b647cd9744da324103e6c33c5248bda359ab",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/insects_gradual_balanced_sgd_logistic.json": "90ebf26278366ceff9274919d4c0e2608f9e27975e56960ded6fa9d875a0f947",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/insects_gradual_balanced_sgd_modified_huber.json": "161ec43c84b9c9a6fa32f30be27bb5c4a23908827c73057e2f6579d5c4a3f79e",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/ozone_level_gaussian_nb.json": "a67752dd944fc649a314ccbe1e29c46c999073f291b1b3609697b574e7447431",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/ozone_level_mlp_online.json": "d17b4d19787e9f4f35628519605b97478e0aed33ea4e08b42b8b18e696ee80cb",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/ozone_level_sgd_logistic.json": "8f54149da31da482b2c2a59093a959eedcc207e4bf9a488b7bc060089a951d42",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/ozone_level_sgd_modified_huber.json": "b8f49fc25cab0c5949dcd289ad7ad87e11ca5ddf1569e2e4a2af9aa2e7f5dad7",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/poker_gaussian_nb.json": "6364f8270cc58da6a64eb423c232a61b64c65b2dda2f7b392f59c2fa75d649b5",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/poker_mlp_online.json": "366ddd67d281cd1c77cd500d591714df0a302c542b882057ba55ee34c120bd17",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/poker_sgd_logistic.json": "89bfc0f88af55a87e2f1e8002e7f0a4dd0e078d5926f83514a501722f096fe8a",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/poker_sgd_modified_huber.json": "0680c0d2a00e250fc33eef32a186cf2bdad50baf34eaa1c2864bf704b49509f2",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/spam_gaussian_nb.json": "f035640679ff7163998f6e3da9d982abe22e7763c048e3aa7d4cff433c5a8c54",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/spam_mlp_online.json": "be3573aece42e7ac009df9ea6ab2a973a2aad153119218b73dc3a9808139e910",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/spam_sgd_logistic.json": "225ca231bb6464f21b6c7acd5bc0b6e79ff66f0eb2e525ac454bfd61e11609fa",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/spam_sgd_modified_huber.json": "91a2a6a9701aa108e7fd506c1d3330edd23fd8b3f87ccbd33dfe8740ba720e5b",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/weather_gaussian_nb.json": "1b717752ce82a8ed0e1a936ab8169bf6f4a7e5fd0f2ea293561a5169a0913cb9",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/weather_mlp_online.json": "a30934fe626b906ab7be618bf12b127648508cb0264b8b03655b50d6481de64c",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/weather_sgd_logistic.json": "17e02f7dd915c91a0478535d3ffcc11a7ea74adf7616cf533524b52b32717166",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/units/weather_sgd_modified_huber.json": "c6570f2467ca090f4f8799d6aebf6858fb35aa4aec2fcd7888dc593b1777bac0",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/raw/units/spam_gaussian_nb.npz": "2b5caa2ef1e0289453ce157db98bd73c986b09239a441f6af2990937e7eb4f1a",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/raw/units/spam_sgd_logistic.npz": "ad4c86cca336255d764e5f7bd91ef36e2e0133e1882dae76dedeef31a3300ed9",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/raw/units/spam_sgd_modified_huber.npz": "f1016434cf9b6778de0e864079c718b0f234c975820b1a2a45a9ff590e7b598d",
+    "studies/2026-10-10_local_option_b3_ordered_expansion/raw/units/spam_mlp_online.npz": "1b7a46178e44388a5077f8742635938d15877f870fc201cf88d00944ae0e87cd"
+  },
+  "parameters": {
+    "warmup": 500,
+    "horizon": 500,
+    "stride": 500,
+    "learner_seed": 20260826,
+    "windows": [
+      20,
+      40,
+      100,
+      200,
+      500
+    ],
+    "cap": 250000,
+    "learners": [
+      "gaussian_nb",
+      "sgd_logistic",
+      "sgd_modified_huber",
+      "mlp_online"
+    ],
+    "datasets": {
+      "electricity": 45312,
+      "ozone_level": 2536,
+      "insects_abrupt_balanced": 52848,
+      "insects_gradual_balanced": 24150,
+      "weather": 18159,
+      "covertype": 250000,
+      "airlines": 250000,
+      "poker": 250000,
+      "spam": 9324
+    },
+    "external_cache_receipt": {
+      "weather/NEweather_data.csv": "e38ef95890ec0df3daee0493e92e59c38ae1c27cd01c4805367f189d52dfeed9",
+      "weather/NEweather_class.csv": "90f39b754a9c95fc34047beb41752ebeb6fa1cde4e2d03fad3d3c5a46aee360f",
+      "covType/covType.arff": "dd9bb07550768d0a082f30e3ee4a00cedcaf7167b5fe9fda74cb6a8f841ce3fe",
+      "airlines/airlines.arff": "7bfce325159fef5aa11f1618a3dfe0b582973a70c3df08b01949b45ac37cb537",
+      "poker/poker-lsn.arff": "7c395a6d5bdd45155e37cd857f8ae7f5a44175e41361be5dd2e9a7d9a3f66d77",
+      "spam/spam.libsvm": "4b454f20916fe7064be92983175f8566a4cf303568c394bc99648a568ae585f3"
+    },
+    "historical_cache": "<controlled-workspace-parent>/_local_data_cache/softmcc_drift_20260826 (4/4 hashes verified 2026-10-09)",
+    "spam_vocabulary_prefix": 500,
+    "repaired_dataset": "spam"
+  },
+  "unit_timeout_seconds": 3600,
+  "workers": 4,
+  "entry": {
+    "b3": {
+      "module": "b3_unit",
+      "function": "compute_unit"
+    }
+  }
+}

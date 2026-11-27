@@ -28,3 +28,8 @@ studies/**/results/heartbeat.json
 studies/**/results/terminal_status.json
 studies/**/results/attempts/
 __pycache__/
+
+# Retained run logs of the October layers: the stage-A records of two aborted attempts and a
+# hash-pinned positive-control input of the Stage 4 recompute.
+!studies/*/stage_a.log
+!studies/2026-10-09_local_option_b5c/analysis/stage4_new/stdout.log

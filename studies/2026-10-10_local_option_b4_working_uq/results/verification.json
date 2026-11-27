@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-10-10_local_option_b4_working_uq",
+  "timestamp": "2026-10-10T16:12:41.986262+00:00",
+  "execution": {
+    "attempt": "20261010T150530_33240",
+    "completed_units": 96,
+    "elapsed_seconds_this_attempt": 3963.7492569000024,
+    "ended_at": "2026-10-10T16:11:34.286670+00:00",
+    "expected_units": 96,
+    "started_at": "2026-10-10T14:59:34.981505+00:00",
+    "status": "completed"
+  },
+  "frozen_inputs_unchanged": true,
+  "historical_inputs_unchanged": true,
+  "extra_checks": {
+    "verification_units.json": true
+  },
+  "pass_all": true
+}

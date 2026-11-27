@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "freeze_id": "2026-10-10_local_option_b4_working_uq",
+  "run_id": "2026-10-10_local_option_b4_working_uq",
+  "status": "prospectively_frozen",
+  "lineage": {
+    "candidate": {
+      "path": "studies/2026-10-10_local_option_b4_working_uq/freeze/candidate.json",
+      "sha256": "52929203ceb8f75dd440ffd23e9447d0730fe8a8be39728e3f284896652bcbdc",
+      "size_bytes": 2218
+    },
+    "review": {
+      "path": "studies/2026-10-10_local_option_b4_working_uq/freeze/review.json",
+      "sha256": "8b8cce9c1a00ef35bd92f21befb20355b4c8505b6dad62681c23e060d0008520",
+      "size_bytes": 413,
+      "binds_candidate_sha256": "52929203ceb8f75dd440ffd23e9447d0730fe8a8be39728e3f284896652bcbdc"
+    },
+    "decision": {
+      "path": "studies/2026-10-10_local_option_b4_working_uq/freeze/decision.json",
+      "sha256": "054fef2f509dcddc6842a883331651924fbdb219b407aac4a48cdbd717672ed8",
+      "size_bytes": 273,
+      "binds_review_sha256": "8b8cce9c1a00ef35bd92f21befb20355b4c8505b6dad62681c23e060d0008520"
+    },
+    "final": {
+      "path": "studies/2026-10-10_local_option_b4_working_uq/freeze/final.json",
+      "sha256": "b9a96b307a83f3965c60e4184f90b64f4ad03df108bc55783278b0e8c03d5489",
+      "size_bytes": 282,
+      "binds_candidate_sha256": "52929203ceb8f75dd440ffd23e9447d0730fe8a8be39728e3f284896652bcbdc",
+      "binds_decision_sha256": "054fef2f509dcddc6842a883331651924fbdb219b407aac4a48cdbd717672ed8"
+    }
+  },
+  "design_contract": {
+    "required_metrics": [
+      "coverage_joint",
+      "coverage_conditional",
+      "mean_length_defined",
+      "rmse",
+      "support_fraction"
+    ],
+    "required_baselines": [
+      "iid_delta",
+      "hac_l1_delta",
+      "hac_andrews_delta",
+      "mbb_andrews",
+      "mbb_cuberoot",
+      "stationary_andrews",
+      "iid_second_order_correction"
+    ],
+    "evaluator_semantics": {
+      "applicability": "not_applicable",
+      "not_applicable_reason": "Interval and bias-correction evaluation under a stationary dependence model; no policy simulation or intervention attribution."
+    }
+  },
+  "post_gate_continuation": {
+    "confirmatory_on_primary_fail": "forbidden",
+    "primary_verdict_immutable": true,
+    "exploratory_result_may_upgrade_primary_verdict": false,
+    "exploratory_result_may_raise_claim_level": false,
+    "hard_stops": [
+      "ethics",
+      "license",
+      "leakage",
+      "invalid_data",
+      "resource_ceiling"
+    ],
+    "exploratory_non_rescue": {
+      "authorization": "none"
+    },
+    "prospective_contract_sha256": "52929203ceb8f75dd440ffd23e9447d0730fe8a8be39728e3f284896652bcbdc"
+  }
+}

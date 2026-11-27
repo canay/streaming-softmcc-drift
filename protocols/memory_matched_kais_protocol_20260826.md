@@ -1,6 +1,6 @@
 Date/time: 2026-08-26 15:32 +03:00
-Tool: Codex
-Model, if known: GPT-5.6
+Tool: not published
+Model, if known: not published
 Operation ID: memsoftmcc-kais-strengthening-20260826
 
 # Prospective protocol: memory-matched MemSoftMCC strengthening

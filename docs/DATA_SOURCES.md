@@ -103,7 +103,7 @@ that an undocumented selection step has been reproduced.
 ## Later ordered benchmarks and generated studies
 
 Electricity, Ozone Level and the two binary INSECTS variants are acquired by
-`studies/2026-08-26_codex_local_kais_memory_matched/src/memsoftmcc_matched.py`.
+`studies/2026-08-26_local_kais_memory_matched/src/memsoftmcc_matched.py`.
 Their source links and preprocessing are specified by that loader and the
 memory-matched protocol. Set `SOFTMCC_DATA_CACHE` to a private location outside
 the repository. The published CSVs contain derived metric summaries; source
@@ -117,3 +117,27 @@ NPZ/receipt identities are separated from the manifest of shipped files.
 Complete aggregate results, including undefined rates, coverage, out-of-range
 rates and unsuccessful corrections, are included. See `../STUDIES.md`.
 
+## October ordered streams
+
+The October ordered layer (`studies/2026-10-10_local_option_b3_ordered_expansion/`)
+uses nine streams in their documented source order. Electricity, Ozone Level and
+the two INSECTS variants are read from the August cache through the frozen loader
+named above. The other five come from the public benchmark mirror
+https://github.com/vlosing/driftDatasets (folder `realWorld`), downloaded on
+2026-10-10, with these recorded identities:
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `weather/NEweather_data.csv` | 664639 | `e38ef95890ec0df3daee0493e92e59c38ae1c27cd01c4805367f189d52dfeed9` |
+| `weather/NEweather_class.csv` | 36318 | `90f39b754a9c95fc34047beb41752ebeb6fa1cde4e2d03fad3d3c5a46aee360f` |
+| `covType/covType.arff` | 75171050 | `dd9bb07550768d0a082f30e3ee4a00cedcaf7167b5fe9fda74cb6a8f841ce3fe` |
+| `airlines/airlines.arff` | 19166985 | `7bfce325159fef5aa11f1618a3dfe0b582973a70c3df08b01949b45ac37cb537` |
+| `poker/poker-lsn.arff` | 19518660 | `7c395a6d5bdd45155e37cd857f8ae7f5a44175e41361be5dd2e9a7d9a3f66d77` |
+| `spam/spam.libsvm` | 11328912 | `4b454f20916fe7064be92983175f8566a4cf303568c394bc99648a568ae585f3` |
+
+Covertype, Airlines and Poker use their first 250,000 observations, as fixed in
+the protocol. `src/b3_data.py` reads two private cache roots, `HIST_CACHE` for
+the August cache and `NEW_CACHE` for these files under the folder names shown;
+set both before running the layer. The Spam repair run reads the same Spam file.
+The files are not redistributed here and remain subject to the terms of their
+original sources.

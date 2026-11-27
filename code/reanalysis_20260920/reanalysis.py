@@ -56,12 +56,12 @@ HERE = Path(__file__).resolve().parent
 # rather than a fork that would drift. The root is whichever ancestor contains a
 # layout that resolves.
 _LAYOUTS = (
-    ("experiments/2026-08-26_codex_local_kais_memory_matched_reclosure/raw/ordered_anchors.csv",
-     "experiments/2026-08-26_codex_local_kais_memory_matched_reclosure/evidence/ordered_matched_contrasts.csv",
-     "experiments/2026-08-27_claude_local_finite_ess_bias/evidence/stage1_raw.json"),
-    ("studies/2026-08-26_codex_local_kais_memory_matched/raw/ordered_anchors.csv",
-     "studies/2026-08-26_codex_local_kais_memory_matched/evidence/ordered_matched_contrasts.csv",
-     "studies/2026-08-27_claude_local_finite_ess_bias/evidence/stage1_raw.json"),
+    ("experiments/2026-08-26_local_kais_memory_matched_reclosure/raw/ordered_anchors.csv",
+     "experiments/2026-08-26_local_kais_memory_matched_reclosure/evidence/ordered_matched_contrasts.csv",
+     "experiments/2026-08-27_local_finite_ess_bias/evidence/stage1_raw.json"),
+    ("studies/2026-08-26_local_kais_memory_matched/raw/ordered_anchors.csv",
+     "studies/2026-08-26_local_kais_memory_matched/evidence/ordered_matched_contrasts.csv",
+     "studies/2026-08-27_local_finite_ess_bias/evidence/stage1_raw.json"),
 )
 
 

@@ -1,0 +1,1317 @@
+{
+  "arm": "b2",
+  "operation_id": "B1B2-PROTOCOL-20261010",
+  "run_id": "2026-10-10_local_option_b2_synthetic",
+  "protocol": "PROTOCOL_FROZEN.md",
+  "protocol_sha256": "dc0381391d8ff002aadc83ee2ee05c5fddc35ddb63b30a1d14bced49f456a6b9",
+  "change_id": "MCC-DRIFT-20261010-B2-SYNTHETIC",
+  "jobs": [
+    {
+      "id": "abrupt_1000",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1000
+    },
+    {
+      "id": "abrupt_1001",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1001
+    },
+    {
+      "id": "abrupt_1002",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1002
+    },
+    {
+      "id": "abrupt_1003",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1003
+    },
+    {
+      "id": "abrupt_1004",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1004
+    },
+    {
+      "id": "abrupt_1005",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1005
+    },
+    {
+      "id": "abrupt_1006",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1006
+    },
+    {
+      "id": "abrupt_1007",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1007
+    },
+    {
+      "id": "abrupt_1008",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1008
+    },
+    {
+      "id": "abrupt_1009",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1009
+    },
+    {
+      "id": "abrupt_1010",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1010
+    },
+    {
+      "id": "abrupt_1011",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1011
+    },
+    {
+      "id": "abrupt_1012",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1012
+    },
+    {
+      "id": "abrupt_1013",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1013
+    },
+    {
+      "id": "abrupt_1014",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1014
+    },
+    {
+      "id": "abrupt_1015",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1015
+    },
+    {
+      "id": "abrupt_1016",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1016
+    },
+    {
+      "id": "abrupt_1017",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1017
+    },
+    {
+      "id": "abrupt_1018",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1018
+    },
+    {
+      "id": "abrupt_1019",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1019
+    },
+    {
+      "id": "abrupt_1020",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1020
+    },
+    {
+      "id": "abrupt_1021",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1021
+    },
+    {
+      "id": "abrupt_1022",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1022
+    },
+    {
+      "id": "abrupt_1023",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1023
+    },
+    {
+      "id": "abrupt_1024",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1024
+    },
+    {
+      "id": "abrupt_1025",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1025
+    },
+    {
+      "id": "abrupt_1026",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1026
+    },
+    {
+      "id": "abrupt_1027",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1027
+    },
+    {
+      "id": "abrupt_1028",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1028
+    },
+    {
+      "id": "abrupt_1029",
+      "stage": "b2",
+      "arm": "abrupt",
+      "seed": 1029
+    },
+    {
+      "id": "gradual_2000",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2000
+    },
+    {
+      "id": "gradual_2001",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2001
+    },
+    {
+      "id": "gradual_2002",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2002
+    },
+    {
+      "id": "gradual_2003",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2003
+    },
+    {
+      "id": "gradual_2004",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2004
+    },
+    {
+      "id": "gradual_2005",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2005
+    },
+    {
+      "id": "gradual_2006",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2006
+    },
+    {
+      "id": "gradual_2007",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2007
+    },
+    {
+      "id": "gradual_2008",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2008
+    },
+    {
+      "id": "gradual_2009",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2009
+    },
+    {
+      "id": "gradual_2010",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2010
+    },
+    {
+      "id": "gradual_2011",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2011
+    },
+    {
+      "id": "gradual_2012",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2012
+    },
+    {
+      "id": "gradual_2013",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2013
+    },
+    {
+      "id": "gradual_2014",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2014
+    },
+    {
+      "id": "gradual_2015",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2015
+    },
+    {
+      "id": "gradual_2016",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2016
+    },
+    {
+      "id": "gradual_2017",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2017
+    },
+    {
+      "id": "gradual_2018",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2018
+    },
+    {
+      "id": "gradual_2019",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2019
+    },
+    {
+      "id": "gradual_2020",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2020
+    },
+    {
+      "id": "gradual_2021",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2021
+    },
+    {
+      "id": "gradual_2022",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2022
+    },
+    {
+      "id": "gradual_2023",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2023
+    },
+    {
+      "id": "gradual_2024",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2024
+    },
+    {
+      "id": "gradual_2025",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2025
+    },
+    {
+      "id": "gradual_2026",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2026
+    },
+    {
+      "id": "gradual_2027",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2027
+    },
+    {
+      "id": "gradual_2028",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2028
+    },
+    {
+      "id": "gradual_2029",
+      "stage": "b2",
+      "arm": "gradual",
+      "seed": 2029
+    },
+    {
+      "id": "recurring_3000",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3000
+    },
+    {
+      "id": "recurring_3001",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3001
+    },
+    {
+      "id": "recurring_3002",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3002
+    },
+    {
+      "id": "recurring_3003",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3003
+    },
+    {
+      "id": "recurring_3004",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3004
+    },
+    {
+      "id": "recurring_3005",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3005
+    },
+    {
+      "id": "recurring_3006",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3006
+    },
+    {
+      "id": "recurring_3007",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3007
+    },
+    {
+      "id": "recurring_3008",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3008
+    },
+    {
+      "id": "recurring_3009",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3009
+    },
+    {
+      "id": "recurring_3010",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3010
+    },
+    {
+      "id": "recurring_3011",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3011
+    },
+    {
+      "id": "recurring_3012",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3012
+    },
+    {
+      "id": "recurring_3013",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3013
+    },
+    {
+      "id": "recurring_3014",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3014
+    },
+    {
+      "id": "recurring_3015",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3015
+    },
+    {
+      "id": "recurring_3016",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3016
+    },
+    {
+      "id": "recurring_3017",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3017
+    },
+    {
+      "id": "recurring_3018",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3018
+    },
+    {
+      "id": "recurring_3019",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3019
+    },
+    {
+      "id": "recurring_3020",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3020
+    },
+    {
+      "id": "recurring_3021",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3021
+    },
+    {
+      "id": "recurring_3022",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3022
+    },
+    {
+      "id": "recurring_3023",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3023
+    },
+    {
+      "id": "recurring_3024",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3024
+    },
+    {
+      "id": "recurring_3025",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3025
+    },
+    {
+      "id": "recurring_3026",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3026
+    },
+    {
+      "id": "recurring_3027",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3027
+    },
+    {
+      "id": "recurring_3028",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3028
+    },
+    {
+      "id": "recurring_3029",
+      "stage": "b2",
+      "arm": "recurring",
+      "seed": 3029
+    },
+    {
+      "id": "stationary_4000",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4000
+    },
+    {
+      "id": "stationary_4001",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4001
+    },
+    {
+      "id": "stationary_4002",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4002
+    },
+    {
+      "id": "stationary_4003",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4003
+    },
+    {
+      "id": "stationary_4004",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4004
+    },
+    {
+      "id": "stationary_4005",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4005
+    },
+    {
+      "id": "stationary_4006",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4006
+    },
+    {
+      "id": "stationary_4007",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4007
+    },
+    {
+      "id": "stationary_4008",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4008
+    },
+    {
+      "id": "stationary_4009",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4009
+    },
+    {
+      "id": "stationary_4010",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4010
+    },
+    {
+      "id": "stationary_4011",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4011
+    },
+    {
+      "id": "stationary_4012",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4012
+    },
+    {
+      "id": "stationary_4013",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4013
+    },
+    {
+      "id": "stationary_4014",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4014
+    },
+    {
+      "id": "stationary_4015",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4015
+    },
+    {
+      "id": "stationary_4016",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4016
+    },
+    {
+      "id": "stationary_4017",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4017
+    },
+    {
+      "id": "stationary_4018",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4018
+    },
+    {
+      "id": "stationary_4019",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4019
+    },
+    {
+      "id": "stationary_4020",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4020
+    },
+    {
+      "id": "stationary_4021",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4021
+    },
+    {
+      "id": "stationary_4022",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4022
+    },
+    {
+      "id": "stationary_4023",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4023
+    },
+    {
+      "id": "stationary_4024",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4024
+    },
+    {
+      "id": "stationary_4025",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4025
+    },
+    {
+      "id": "stationary_4026",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4026
+    },
+    {
+      "id": "stationary_4027",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4027
+    },
+    {
+      "id": "stationary_4028",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4028
+    },
+    {
+      "id": "stationary_4029",
+      "stage": "b2",
+      "arm": "stationary",
+      "seed": 4029
+    },
+    {
+      "id": "joint_under_6000",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6000
+    },
+    {
+      "id": "joint_under_6001",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6001
+    },
+    {
+      "id": "joint_under_6002",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6002
+    },
+    {
+      "id": "joint_under_6003",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6003
+    },
+    {
+      "id": "joint_under_6004",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6004
+    },
+    {
+      "id": "joint_under_6005",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6005
+    },
+    {
+      "id": "joint_under_6006",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6006
+    },
+    {
+      "id": "joint_under_6007",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6007
+    },
+    {
+      "id": "joint_under_6008",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6008
+    },
+    {
+      "id": "joint_under_6009",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6009
+    },
+    {
+      "id": "joint_under_6010",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6010
+    },
+    {
+      "id": "joint_under_6011",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6011
+    },
+    {
+      "id": "joint_under_6012",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6012
+    },
+    {
+      "id": "joint_under_6013",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6013
+    },
+    {
+      "id": "joint_under_6014",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6014
+    },
+    {
+      "id": "joint_under_6015",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6015
+    },
+    {
+      "id": "joint_under_6016",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6016
+    },
+    {
+      "id": "joint_under_6017",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6017
+    },
+    {
+      "id": "joint_under_6018",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6018
+    },
+    {
+      "id": "joint_under_6019",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6019
+    },
+    {
+      "id": "joint_under_6020",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6020
+    },
+    {
+      "id": "joint_under_6021",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6021
+    },
+    {
+      "id": "joint_under_6022",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6022
+    },
+    {
+      "id": "joint_under_6023",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6023
+    },
+    {
+      "id": "joint_under_6024",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6024
+    },
+    {
+      "id": "joint_under_6025",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6025
+    },
+    {
+      "id": "joint_under_6026",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6026
+    },
+    {
+      "id": "joint_under_6027",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6027
+    },
+    {
+      "id": "joint_under_6028",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6028
+    },
+    {
+      "id": "joint_under_6029",
+      "stage": "b2",
+      "arm": "joint_under",
+      "seed": 6029
+    },
+    {
+      "id": "joint_over_6100",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6100
+    },
+    {
+      "id": "joint_over_6101",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6101
+    },
+    {
+      "id": "joint_over_6102",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6102
+    },
+    {
+      "id": "joint_over_6103",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6103
+    },
+    {
+      "id": "joint_over_6104",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6104
+    },
+    {
+      "id": "joint_over_6105",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6105
+    },
+    {
+      "id": "joint_over_6106",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6106
+    },
+    {
+      "id": "joint_over_6107",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6107
+    },
+    {
+      "id": "joint_over_6108",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6108
+    },
+    {
+      "id": "joint_over_6109",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6109
+    },
+    {
+      "id": "joint_over_6110",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6110
+    },
+    {
+      "id": "joint_over_6111",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6111
+    },
+    {
+      "id": "joint_over_6112",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6112
+    },
+    {
+      "id": "joint_over_6113",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6113
+    },
+    {
+      "id": "joint_over_6114",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6114
+    },
+    {
+      "id": "joint_over_6115",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6115
+    },
+    {
+      "id": "joint_over_6116",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6116
+    },
+    {
+      "id": "joint_over_6117",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6117
+    },
+    {
+      "id": "joint_over_6118",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6118
+    },
+    {
+      "id": "joint_over_6119",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6119
+    },
+    {
+      "id": "joint_over_6120",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6120
+    },
+    {
+      "id": "joint_over_6121",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6121
+    },
+    {
+      "id": "joint_over_6122",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6122
+    },
+    {
+      "id": "joint_over_6123",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6123
+    },
+    {
+      "id": "joint_over_6124",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6124
+    },
+    {
+      "id": "joint_over_6125",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6125
+    },
+    {
+      "id": "joint_over_6126",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6126
+    },
+    {
+      "id": "joint_over_6127",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6127
+    },
+    {
+      "id": "joint_over_6128",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6128
+    },
+    {
+      "id": "joint_over_6129",
+      "stage": "b2",
+      "arm": "joint_over",
+      "seed": 6129
+    },
+    {
+      "id": "joint_shift_6200",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6200
+    },
+    {
+      "id": "joint_shift_6201",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6201
+    },
+    {
+      "id": "joint_shift_6202",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6202
+    },
+    {
+      "id": "joint_shift_6203",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6203
+    },
+    {
+      "id": "joint_shift_6204",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6204
+    },
+    {
+      "id": "joint_shift_6205",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6205
+    },
+    {
+      "id": "joint_shift_6206",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6206
+    },
+    {
+      "id": "joint_shift_6207",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6207
+    },
+    {
+      "id": "joint_shift_6208",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6208
+    },
+    {
+      "id": "joint_shift_6209",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6209
+    },
+    {
+      "id": "joint_shift_6210",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6210
+    },
+    {
+      "id": "joint_shift_6211",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6211
+    },
+    {
+      "id": "joint_shift_6212",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6212
+    },
+    {
+      "id": "joint_shift_6213",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6213
+    },
+    {
+      "id": "joint_shift_6214",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6214
+    },
+    {
+      "id": "joint_shift_6215",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6215
+    },
+    {
+      "id": "joint_shift_6216",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6216
+    },
+    {
+      "id": "joint_shift_6217",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6217
+    },
+    {
+      "id": "joint_shift_6218",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6218
+    },
+    {
+      "id": "joint_shift_6219",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6219
+    },
+    {
+      "id": "joint_shift_6220",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6220
+    },
+    {
+      "id": "joint_shift_6221",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6221
+    },
+    {
+      "id": "joint_shift_6222",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6222
+    },
+    {
+      "id": "joint_shift_6223",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6223
+    },
+    {
+      "id": "joint_shift_6224",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6224
+    },
+    {
+      "id": "joint_shift_6225",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6225
+    },
+    {
+      "id": "joint_shift_6226",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6226
+    },
+    {
+      "id": "joint_shift_6227",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6227
+    },
+    {
+      "id": "joint_shift_6228",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6228
+    },
+    {
+      "id": "joint_shift_6229",
+      "stage": "b2",
+      "arm": "joint_shift",
+      "seed": 6229
+    }
+  ],
+  "immutable_inputs": {
+    "IMPLEMENTATION_CHECKS.json": "4cae8d2cb05bdac969e457f13541c230a218d3511166f07abce70cb14eeab515",
+    "PROTOCOL_FROZEN.md": "dc0381391d8ff002aadc83ee2ee05c5fddc35ddb63b30a1d14bced49f456a6b9",
+    "src/analyze_b2.py": "8857ad477e9b72b6a907fd150ecfe73d22e7e7d5b5f251c1d06d31922310b76e",
+    "src/b1b2_estimators.py": "94dcfe88d77b5cea336a7c3bb386537dab5e71f64a622d13e7272a8b402337f2",
+    "src/b1b2_stats.py": "f22b32eb633efc3a9e6dde414c3db695342ab6fc46d205dd4d21ba3e2df00250",
+    "src/b2_unit.py": "7c1171f94ca59d3263b98ae0596526e33f84f0af8429618ce30d61f12458bf89",
+    "src/durable_runner.py": "8d421b1752798b3bb944a4bb51e60874cee79ca27785f99d15b87cb7de54d012",
+    "src/memsoftmcc_matched.py": "68490f4a6f6669e37acca132854ff3d04dcde046b69a78b2bb18b5276aff6d20",
+    "src/tests_b1b2.py": "4466351ce066b6376e1e859599e338d7b20672b4186d8b353b1a306b4e148cfc"
+  },
+  "historical_inputs": {
+    "studies/2026-08-26_local_kais_memory_matched/src/memsoftmcc_matched.py": "68490f4a6f6669e37acca132854ff3d04dcde046b69a78b2bb18b5276aff6d20",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1000.npz": "56b056102ee26000b94419f01fb4a9e665b5083dac8adc8b4fe180ebb1080a75",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1001.npz": "4980bdace746929810a876bb34a0d14f756e6b271fcbe414afc52d5827a686c2",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1002.npz": "ffcd25cbf01a5ac939426233bc40ed12e8d2d6d6ffcfa8df6cde0f4ce8ceb6d5",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1003.npz": "3b20491630f0e3c4479a819efd378f121c95dded5507f3d1ae871e5d27339239",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1004.npz": "8775e0875af3a44a8bb4f2faaad487f794171dc6ed218a50208db8f02832afdc",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1005.npz": "f52de3f5ee14220271ebafca362f9ae8ac86ce1c5fa522e8464c31036fce0022",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1006.npz": "570db75cc0ed5cd319cd3f82b39065935d1ed5db5a0925654b88723b3d7372f0",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1007.npz": "1a0febbbc685bdeb4e4ab1ccbc077f58d27ed2d515ab255c25c10e9fa6085cf5",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1008.npz": "b1b3ec3c58a5fecb2437007759d008923267a0590f9477820810156d5911e664",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1009.npz": "8b3110d8e57b5fe813bfca11162c9d1b1f73b1a07525b6d4f953044e929b585b",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1010.npz": "f77e5d9601ece05d8d553c19122b09e3634d535fb8ee3fe982bde8070e01b4f1",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1011.npz": "3df36cae1306ea9d6b458296c6f93445cdab0482fe05c08082aa2353b5633d93",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1012.npz": "91a1331da18d25bcc8a9afad94efa70f9f7879632b72d063a99e63e2212b5ce7",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1013.npz": "14ea575b53cf6691e8c65894075167017592999776c73d477292acbe3c9125be",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1014.npz": "99deb11595df8e445a80e5539c727186ee10334570a624ef5779696de10f3966",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1015.npz": "2fbc57bda2c9c2d933b27f9e8242728ad07ea1ade9324d0f2e3d17fcf6f1d88e",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1016.npz": "59270fd0784a050a2b732131fef962418ec4aebddc8a2d83acbe3ca67d705ee7",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1017.npz": "fcca97d490e2011e03cebd97dbd72f1e112b5dc51a5e5867829e6f489cc2c4e8",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1018.npz": "ba62b5c22a7b7de81d7718d9f33ad2c34db49fdc9c08537816fdb7fd6b8c10bd",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1019.npz": "050e6bb04157a3308f79e64519372d7ae6d8916adfa8fca1b0ba16359c73b2b8",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1020.npz": "8d80ed29ba6b4538a4b3829853f975200e4af0ff84ec651b3850d7e5dc1b4bf5",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1021.npz": "b4e3883c76659a644c30be2d166c386a28ebb2e9e1c9ad40dd2c3f8e3ad6f3ef",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1022.npz": "c87e149c13da3a76d14de333b789ba6df56c1fd4a755a792756bdcd1722ec731",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1023.npz": "95c0afe058388056a55b5f2a45893ac07a99930444691a006ec26a46dc561497",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1024.npz": "9187894c794da95349355a90e99317ae83ac8be111a28b31ff63e60b789a1af9",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1025.npz": "9fe28a42c20a88712ed61082e3b14c2ab3b469c18efcadd402b9c4e1cd5e38a6",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1026.npz": "d4746ba9d78ac0f41b6b38512d5f7777362f2464e8ef088fe4f630a501a84200",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1027.npz": "4f3835446632f4be3e4290b737af6f5dd6315d9d13ce25b7dc2c811614797742",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1028.npz": "8f529619ca889a8eadfc98b3f2faa6844491bf8416298db6445b2596ea27419f",
+    "studies/2026-08-26_local_kais_memory_matched/raw/synthetic_units/abrupt_1029.npz": "60692a38bffccfd0a165e664334310ee5b375b473f536502a41593277c1030c4"
+  },
+  "unit_timeout_seconds": 900,
+  "workers": 4,
+  "b2_run": null
+}

@@ -1,0 +1,97 @@
+{
+  "operation_id": "OPTION-B-FINISH-20261010",
+  "seed": 20261010,
+  "reps": 400,
+  "alpha": 0.05,
+  "delta": 0.1,
+  "placement_rule": "main_text if refined bound < 1 at w in {200, 500} for every k >= w (both kernels) and coverage >= 1 - alpha in every cell; else supplement",
+  "placement": "main_text",
+  "cells_w_ge_200_k_ge_w": [
+    {
+      "w": 200,
+      "k": 200,
+      "kernel": "window",
+      "bound_refined": 0.511154595510542,
+      "bound_original": 5.470084404503076,
+      "max_error": 0.002208295960935261
+    },
+    {
+      "w": 200,
+      "k": 200,
+      "kernel": "fading",
+      "bound_refined": 0.6063231799110863,
+      "bound_original": 5.695639450558987,
+      "max_error": 0.05493982787461121
+    },
+    {
+      "w": 200,
+      "k": 400,
+      "kernel": "window",
+      "bound_refined": 0.511154595510542,
+      "bound_original": 5.470084404503076,
+      "max_error": 0.002894740860965847
+    },
+    {
+      "w": 200,
+      "k": 400,
+      "kernel": "fading",
+      "bound_refined": 0.5238730868924316,
+      "bound_original": 5.50060945178383,
+      "max_error": 0.007334222318909817
+    },
+    {
+      "w": 500,
+      "k": 500,
+      "kernel": "window",
+      "bound_refined": 0.21722816795051128,
+      "bound_original": 3.4595851423191064,
+      "max_error": 0.0010319696923126453
+    },
+    {
+      "w": 500,
+      "k": 500,
+      "kernel": "fading",
+      "bound_refined": 0.28865774919805554,
+      "bound_original": 3.6851450246128667,
+      "max_error": 0.054461647330107665
+    },
+    {
+      "w": 500,
+      "k": 1000,
+      "kernel": "window",
+      "bound_refined": 0.21722816795051128,
+      "bound_original": 3.4595851423191073,
+      "max_error": 0.0012122732629242794
+    },
+    {
+      "w": 500,
+      "k": 1000,
+      "kernel": "fading",
+      "bound_refined": 0.22678985507892713,
+      "bound_original": 3.4901112495252797,
+      "max_error": 0.007329811069821585
+    }
+  ],
+  "min_coverage_refined": 1.0,
+  "all_cells_cover": true,
+  "max_ratio_error_to_refined_bound": 0.4092815309320609,
+  "refined_below_one_count": 12,
+  "cells": 30,
+  "original_bound_range": [
+    3.4595851423191064,
+    18.131259044928868
+  ],
+  "refined_bound_range": [
+    0.21722816795051128,
+    101.56996062285107
+  ],
+  "eb_beats_hoeffding_any": true,
+  "margin_failure_rate": 8.333333333333333e-05,
+  "R_g": 1.9999999999999996,
+  "C_delta_original": 16.666666666666664,
+  "gradient_at_theta1": [
+    -2.0,
+    -2.0,
+    4.0
+  ]
+}

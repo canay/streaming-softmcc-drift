@@ -1,0 +1,45 @@
+{
+  "identity_ozone_level_gaussian_nb": {
+    "byte_equal": true,
+    "seconds": 1.2787891999905696,
+    "pass": true
+  },
+  "identity_insects_gradual_balanced_sgd_logistic": {
+    "byte_equal": true,
+    "seconds": 17.386547999994946,
+    "pass": true
+  },
+  "timing_weather_new_learners": {
+    "sgd_modified_huber": {
+      "seconds": 13.873199000008754,
+      "n": 18159,
+      "mean_prob": 0.37517152177290597,
+      "finite": true
+    },
+    "mlp_online": {
+      "seconds": 24.97477479999361,
+      "n": 18159,
+      "mean_prob": 0.3128012190216467,
+      "finite": true
+    },
+    "pass": true
+  },
+  "one_unit_weather_gnb_seconds": 15.087923499988392,
+  "one_unit_summary_fad100": {
+    "dataset": "weather",
+    "learner": "gaussian_nb",
+    "estimator": "fad100",
+    "kernel": "fading",
+    "w": 100,
+    "param": 0.9801980198019802,
+    "n_observations": 17659,
+    "n_anchors": 34,
+    "n_valid_anchors": 34,
+    "mean_future_gap": 0.06708339947180256,
+    "median_future_gap": 0.05856641236188345,
+    "undefined_trace_rate": 5.662834815108443e-05,
+    "eligible_half_rule": true,
+    "support_label": "adequate"
+  },
+  "all_pass": true
+}

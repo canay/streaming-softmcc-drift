@@ -1,0 +1,165 @@
+{
+  "operation_id": "SOFTMCC-ROUND-B-APPLY-A-20261015",
+  "change_id": "MCC-DRIFT-20261015-B6-BERNSTEIN-RANGE",
+  "evidence_kind": "retrospective-recompute",
+  "written_at": "2026-10-15T15:48:03.693493+00:00",
+  "inputs_sha256": {
+    "results/bound_table.csv": "659b53de725ca75b822ac3ab51c2dff4d6a37d68fc17837814fe3c8ecc026771",
+    "results/hessian_bounds.json": "9e925db3a9bb035972d54c30fd8d665f9ef712a582a5fd55337627cbb55e18e9",
+    "results/analysis.json": "14d9bb4dd7b2f384089d40e1da7c9d37c5f143885564cdf72730e49559f63f33",
+    "PROTOCOL_FROZEN.md": "d6b75b221d086f99c87b574d4cd764d6675ed9f3149dc47ace13af20af899bac",
+    "src/b6_simulate.py": "f6260aa75f776a75c619752a71a45658791df1587c6446673ce3a3dfcf4ff252"
+  },
+  "alpha": 0.05,
+  "R_g": 1.9999999999999996,
+  "u_pre": -0.5,
+  "u_post": -0.8999999999999999,
+  "log_8_over_alpha": 5.075173815233827,
+  "log_16_over_alpha": 5.768320995793772,
+  "corrected_form": "sqrt(2 V log(16/alpha)/w) + 7 R_g log(16/alpha)/(3(w-1)), both tails of (u_s - min S)/R_g at alpha/8 each",
+  "verification": {
+    "closed_form_reproduces_stored_eb_max_all_15_cells": true,
+    "tolerance": 1e-12
+  },
+  "window_cells": 15,
+  "corrected_smaller_than_hoeffding": {
+    "count": 8,
+    "cells": [
+      [
+        100,
+        100
+      ],
+      [
+        100,
+        200
+      ],
+      [
+        200,
+        100
+      ],
+      [
+        200,
+        200
+      ],
+      [
+        200,
+        400
+      ],
+      [
+        500,
+        250
+      ],
+      [
+        500,
+        500
+      ],
+      [
+        500,
+        1000
+      ]
+    ]
+  },
+  "corrected_not_smaller": {
+    "count": 7,
+    "cells": [
+      [
+        20,
+        10
+      ],
+      [
+        20,
+        20
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        40,
+        20
+      ],
+      [
+        40,
+        40
+      ],
+      [
+        40,
+        80
+      ],
+      [
+        100,
+        50
+      ]
+    ]
+  },
+  "old_stored_smaller_than_hoeffding": {
+    "count": 14,
+    "cells": [
+      [
+        20,
+        20
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        40,
+        20
+      ],
+      [
+        40,
+        40
+      ],
+      [
+        40,
+        80
+      ],
+      [
+        100,
+        50
+      ],
+      [
+        100,
+        100
+      ],
+      [
+        100,
+        200
+      ],
+      [
+        200,
+        100
+      ],
+      [
+        200,
+        200
+      ],
+      [
+        200,
+        400
+      ],
+      [
+        500,
+        250
+      ],
+      [
+        500,
+        500
+      ],
+      [
+        500,
+        1000
+      ]
+    ]
+  },
+  "below_one_status_changed_by_substituting_smaller_linear_term": [],
+  "example_w500_k500": {
+    "eb_corrected": 0.053945553734878283,
+    "hoeffding": 0.14248050835442475,
+    "eb_old": 0.02373160768646412
+  },
+  "range_only_variant_smaller_count": 9,
+  "unchanged": "Reported refined and original bounds, coverage, Hessian constants and the placement decision do not use the Bernstein form and are unchanged.",
+  "pass": true
+}

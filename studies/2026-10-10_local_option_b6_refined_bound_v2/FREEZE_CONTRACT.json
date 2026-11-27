@@ -1,0 +1,66 @@
+{
+  "schema_version": 3,
+  "freeze_id": "2026-10-10_local_option_b6_refined_bound_v2",
+  "run_id": "2026-10-10_local_option_b6_refined_bound_v2",
+  "status": "prospectively_frozen",
+  "lineage": {
+    "candidate": {
+      "path": "studies/2026-10-10_local_option_b6_refined_bound_v2/freeze/candidate.json",
+      "sha256": "e3cedfde92c13c6ff2506dcc98c301ac373281f995e7ebf038a59850e3f946b6",
+      "size_bytes": 1942
+    },
+    "review": {
+      "path": "studies/2026-10-10_local_option_b6_refined_bound_v2/freeze/review.json",
+      "sha256": "2c711809ea708ccd45cdc9259d3b6483668e39ab08a5ec3edf3e6dbd8bfad594",
+      "size_bytes": 413,
+      "binds_candidate_sha256": "e3cedfde92c13c6ff2506dcc98c301ac373281f995e7ebf038a59850e3f946b6"
+    },
+    "decision": {
+      "path": "studies/2026-10-10_local_option_b6_refined_bound_v2/freeze/decision.json",
+      "sha256": "f962fe14159c9de6fd0c83868e1c48740a1fe3ac1fca28b9193d1d20a99467db",
+      "size_bytes": 273,
+      "binds_review_sha256": "2c711809ea708ccd45cdc9259d3b6483668e39ab08a5ec3edf3e6dbd8bfad594"
+    },
+    "final": {
+      "path": "studies/2026-10-10_local_option_b6_refined_bound_v2/freeze/final.json",
+      "sha256": "ed56ba249ada9cba2e4a483bf3b6080174e4bdeedb57658f562ea39f2b16f119",
+      "size_bytes": 282,
+      "binds_candidate_sha256": "e3cedfde92c13c6ff2506dcc98c301ac373281f995e7ebf038a59850e3f946b6",
+      "binds_decision_sha256": "f962fe14159c9de6fd0c83868e1c48740a1fe3ac1fca28b9193d1d20a99467db"
+    }
+  },
+  "design_contract": {
+    "required_metrics": [
+      "bound_refined",
+      "bound_original",
+      "coverage_refined",
+      "max_error",
+      "hessian_sup"
+    ],
+    "required_baselines": [
+      "original_theorem_bound",
+      "empirical_bernstein_window_term"
+    ],
+    "evaluator_semantics": {
+      "applicability": "not_applicable",
+      "not_applicable_reason": "Bound evaluation and simulation; no policy simulation or intervention attribution."
+    }
+  },
+  "post_gate_continuation": {
+    "confirmatory_on_primary_fail": "forbidden",
+    "primary_verdict_immutable": true,
+    "exploratory_result_may_upgrade_primary_verdict": false,
+    "exploratory_result_may_raise_claim_level": false,
+    "hard_stops": [
+      "ethics",
+      "license",
+      "leakage",
+      "invalid_data",
+      "resource_ceiling"
+    ],
+    "exploratory_non_rescue": {
+      "authorization": "none"
+    },
+    "prospective_contract_sha256": "e3cedfde92c13c6ff2506dcc98c301ac373281f995e7ebf038a59850e3f946b6"
+  }
+}
